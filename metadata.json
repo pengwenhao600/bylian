@@ -1,0 +1,5 @@
+{
+  "name": "百练",
+  "description": "圆弧扇形卡片式英语学习应用，基于 Kyant0/AndroidLiquidGlass 打造冷色调黑白透明玻璃美学，支持 ZIP 自动提取 JSON 课程、3D 透视倾斜流光、共享元素转场、流体形变弹窗与橡皮筋底部抽屉。",
+  "requestFramePermissions": []
+}

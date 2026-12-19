@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">百练</string>
+    <string name="cd_course_library">打开课程库</string>
+    <string name="cd_switch_course">切换课程</string>
+    <string name="cd_saved_notes">收藏与笔记</string>
+    <string name="cd_more_menu">更多选项</string>
+    <string name="cd_open_lesson">进入课程详情</string>
+    <string name="cd_import_or_template">导入课程与模板</string>
+    <string name="cd_back_to_deck">返回选课台</string>
+    <string name="cd_toggle_bookmark">收藏或取消收藏</string>
+    <string name="cd_toggle_complete">完成或取消打卡</string>
+    <string name="cd_speak_normal">正常语速朗读</string>
+    <string name="cd_speak_slow">慢速朗读</string>
+    <string name="menu_import_file">导入本地 JSON / ZIP 课程</string>
+    <string name="menu_view_template">查看 / 复制 JSON 模板</string>
+    <string name="menu_manage_courses">管理已导入课程</string>
+    <string name="nav_deck">学习</string>
+    <string name="nav_saved">收藏</string>
+    <string name="nav_import">导入</string>
+    <string name="tab_study">精讲</string>
+    <string name="tab_quiz">测验</string>
+    <string name="tab_phrases">表达</string>
+    <string name="label_my_notes">我的笔记</string>
+    <string name="label_saved_tab">收藏单元</string>
+    <string name="label_notes_tab">我的笔记</string>
+    <string name="empty_saved">暂无收藏</string>
+    <string name="empty_notes">暂无笔记</string>
+    <string name="empty_courses">暂无课程</string>
+</resources>

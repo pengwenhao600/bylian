@@ -1,0 +1,4049 @@
+{
+  "schemaVersion": 1,
+  "id": "english-progressive-core",
+  "title": "百练英语核心进阶",
+  "subtitle": "从 Be 动词到自然连读，12 单元 × 3 精讲 × 17 题循序渐进",
+  "author": "百练社区",
+  "language": "en",
+  "version": "3.1.0",
+  "units": [
+    {
+      "id": "u1",
+      "badgeTop": "U",
+      "badgeBottom": "1",
+      "accentHex": "#009688",
+      "title": "单元1 Be 动词与自我介绍",
+      "summary": "最基础：am / is / are 用法、否定疑问与高频初次问候",
+      "sentences": [
+        {
+          "id": "u1_s1",
+          "en": "I am Mike. How are you today?",
+          "zh": "我是迈克。你今天过得怎么样？",
+          "segments": [
+            {
+              "text": "I "
+            },
+            {
+              "text": "am",
+              "grammarId": "g_be"
+            },
+            {
+              "text": " Mike.\n"
+            },
+            {
+              "text": "How are you",
+              "grammarId": "g_how_are_you"
+            },
+            {
+              "text": " today?"
+            }
+          ]
+        },
+        {
+          "id": "u1_s2",
+          "en": "She is not busy right now, and they are ready.",
+          "zh": "她现在不忙，而且他们已经准备好了。",
+          "segments": [
+            {
+              "text": "She "
+            },
+            {
+              "text": "is not",
+              "grammarId": "g_be_neg"
+            },
+            {
+              "text": " busy right now,\nand they "
+            },
+            {
+              "text": "are",
+              "grammarId": "g_be"
+            },
+            {
+              "text": " ready."
+            }
+          ]
+        },
+        {
+          "id": "u1_s3",
+          "en": "Nice to meet you. Where are you from?",
+          "zh": "很高兴认识你。你是哪里人？",
+          "segments": [
+            {
+              "text": "Nice to meet you",
+              "grammarId": "g_meet"
+            },
+            {
+              "text": ".\n"
+            },
+            {
+              "text": "Where are you from",
+              "grammarId": "g_be_q"
+            },
+            {
+              "text": "?"
+            }
+          ]
+        }
+      ],
+      "grammarPoints": [
+        {
+          "id": "g_be",
+          "title": "am / is / are（be 动词肯定）",
+          "tag": "核心语法",
+          "explanation": "I 搭配 am；he / she / it 等单数搭配 is；you / we / they 等复数搭配 are。口语常缩写为 I'm / she's / they're。",
+          "exampleEn": "We are happy to see you.",
+          "exampleZh": "我们很高兴见到你。"
+        },
+        {
+          "id": "g_be_neg",
+          "title": "be 动词否定：not",
+          "tag": "否定句",
+          "explanation": "be 动词否定直接在 am / is / are 后加 not。常用缩写 isn't / aren't（注意 am not 一般不缩成 amn't）。",
+          "exampleEn": "He isn't at home today.",
+          "exampleZh": "他今天不在家。"
+        },
+        {
+          "id": "g_be_q",
+          "title": "be 动词疑问与 Where from",
+          "tag": "疑问句",
+          "explanation": "把 be 动词提前到主语前即构成疑问句，如 Are you ready?；询问国籍或城市常用 Where are you from?。",
+          "exampleEn": "Are they from Canada?",
+          "exampleZh": "他们来自加拿大吗？"
+        },
+        {
+          "id": "g_how_are_you",
+          "title": "How are you?",
+          "tag": "高频寒暄",
+          "explanation": "经典问候语，用来自然开启对话。常见回答：I'm great, thanks! / Pretty good!。",
+          "exampleEn": "Hi Anna! How are you doing?",
+          "exampleZh": "嗨，安娜！你最近怎么样？"
+        },
+        {
+          "id": "g_meet",
+          "title": "Nice to meet you",
+          "tag": "初次礼仪",
+          "explanation": "首次见面用 Nice to meet you；再次见面则改为 Nice to see you again。",
+          "exampleEn": "Nice to meet you, David!",
+          "exampleZh": "很高兴认识你，大卫！"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "u1_p1",
+          "en": "I'm doing great, thanks!",
+          "zh": "我挺好的，谢谢！",
+          "note": "回应问候"
+        },
+        {
+          "id": "u1_p2",
+          "en": "How's it going?",
+          "zh": "最近怎么样？",
+          "note": "朋友间随意寒暄"
+        },
+        {
+          "id": "u1_p3",
+          "en": "Call me Leo.",
+          "zh": "叫我利奥就行。",
+          "note": "自我介绍收尾"
+        },
+        {
+          "id": "u1_p4",
+          "en": "I'm from Hangzhou.",
+          "zh": "我来自杭州。",
+          "note": "回答来源地"
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "u1_q1",
+          "type": "choice",
+          "grammarId": "g_be",
+          "prompt": "选择正确的 be 动词：I ___ Mike.",
+          "options": [
+            "am",
+            "is",
+            "are",
+            "be"
+          ],
+          "answer": "am",
+          "explanation": "第一人称单数 I 固定搭配 am。"
+        },
+        {
+          "id": "u1_q2",
+          "type": "choice",
+          "grammarId": "g_be",
+          "prompt": "选择正确的 be 动词：She ___ my best friend.",
+          "options": [
+            "is",
+            "am",
+            "are",
+            "be"
+          ],
+          "answer": "is",
+          "explanation": "第三人称单数 she 固定搭配 is。"
+        },
+        {
+          "id": "u1_q3",
+          "type": "fill",
+          "grammarId": "g_be",
+          "prompt": "填入正确的 be 动词：They ___ ready for class.",
+          "answer": "are",
+          "explanation": "复数主语 they 搭配 are。",
+          "zh": "他们准备好上课了。"
+        },
+        {
+          "id": "u1_q4",
+          "type": "fill",
+          "grammarId": "g_how_are_you",
+          "prompt": "补全经典问候句：___ are you today?",
+          "answer": "How",
+          "explanation": "How are you today? 表示“你今天过得怎么样？”。",
+          "zh": "你今天过得怎么样？"
+        },
+        {
+          "id": "u1_q5",
+          "type": "choice",
+          "grammarId": "g_be",
+          "prompt": "选择正确的 be 动词：We ___ in the same office.",
+          "options": [
+            "are",
+            "is",
+            "am",
+            "been"
+          ],
+          "answer": "are",
+          "explanation": "复数主语 we 搭配 are。"
+        },
+        {
+          "id": "u1_q6",
+          "type": "choice",
+          "grammarId": "g_be_neg",
+          "prompt": "哪一句正确表达“他现在不忙”？",
+          "options": [
+            "He isn't busy now.",
+            "He don't busy now.",
+            "He not is busy now.",
+            "He aren't busy now."
+          ],
+          "answer": "He isn't busy now.",
+          "explanation": "be 动词否定直接在 is 后加 not，缩写为 isn't。"
+        },
+        {
+          "id": "u1_q7",
+          "type": "fill",
+          "grammarId": "g_be_neg",
+          "prompt": "补全否定词：I am ___ tired at all.",
+          "answer": "not",
+          "explanation": "am 的否定直接在后面加 not。",
+          "zh": "我一点也不累。"
+        },
+        {
+          "id": "u1_q8",
+          "type": "choice",
+          "grammarId": "g_be_q",
+          "prompt": "想问“你是哪里人？”，最地道的句子是：",
+          "options": [
+            "Where are you from?",
+            "Where you is from?",
+            "Where do you from?",
+            "Where am you from?"
+          ],
+          "answer": "Where are you from?",
+          "explanation": "疑问句要把 be 动词 are 放在主语 you 前面。"
+        },
+        {
+          "id": "u1_q9",
+          "type": "fill",
+          "grammarId": "g_be_q",
+          "prompt": "补全一般疑问句：___ you a student here?",
+          "answer": "Are",
+          "explanation": "主语是 you，be 动词提前构成疑问句 Are you...?。",
+          "zh": "你是这里的学生吗？"
+        },
+        {
+          "id": "u1_q10",
+          "type": "choice",
+          "grammarId": "g_meet",
+          "prompt": "第一次认识新同事时应该说：",
+          "options": [
+            "Nice to meet you.",
+            "See you yesterday.",
+            "Long time no see.",
+            "Good night."
+          ],
+          "answer": "Nice to meet you.",
+          "explanation": "初次见面礼貌用语为 Nice to meet you。"
+        },
+        {
+          "id": "u1_q11",
+          "type": "fill",
+          "grammarId": "g_meet",
+          "prompt": "补全初次见面用语：Nice to ___ you!",
+          "answer": "meet",
+          "explanation": "Nice to meet you 表示“很高兴认识你”。",
+          "zh": "很高兴认识你！"
+        },
+        {
+          "id": "u1_q12",
+          "type": "choice",
+          "grammarId": "g_be",
+          "prompt": "选择正确的 be 动词：It ___ a sunny morning.",
+          "options": [
+            "is",
+            "are",
+            "am",
+            "were"
+          ],
+          "answer": "is",
+          "explanation": "单数代词 it 搭配 is。"
+        },
+        {
+          "id": "u1_q13",
+          "type": "choice",
+          "grammarId": "g_be_neg",
+          "prompt": "补全否定句：The bags ___ heavy.",
+          "options": [
+            "aren't",
+            "isn't",
+            "am not",
+            "don't"
+          ],
+          "answer": "aren't",
+          "explanation": "bags 是复数，be 动词否定用 aren't。"
+        },
+        {
+          "id": "u1_q14",
+          "type": "fill",
+          "grammarId": "g_be_q",
+          "prompt": "补全询问来源地的介词：Where is he ___?",
+          "answer": "from",
+          "explanation": "be from 表示“来自某地”。",
+          "zh": "他是哪里人？"
+        },
+        {
+          "id": "u1_q15",
+          "type": "choice",
+          "grammarId": "g_how_are_you",
+          "prompt": "别人问 “How are you?”，最自然的回应是：",
+          "options": [
+            "Pretty good, thanks!",
+            "Yes, I am Mike.",
+            "I'm twenty.",
+            "No, I don't."
+          ],
+          "answer": "Pretty good, thanks!",
+          "explanation": "Pretty good, thanks! 是地道轻松的回应。"
+        },
+        {
+          "id": "u1_q16",
+          "type": "fill",
+          "grammarId": "g_be",
+          "prompt": "填入正确的 be 动词：My sister ___ a doctor.",
+          "answer": "is",
+          "explanation": "my sister 为单数第三人称，用 is。",
+          "zh": "我姐姐是一名医生。"
+        },
+        {
+          "id": "u1_q17",
+          "type": "choice",
+          "grammarId": "g_be",
+          "prompt": "以下哪组缩写是完全正确的？",
+          "options": [
+            "I'm / she's / they're",
+            "I's / she're / they'm",
+            "I're / she'm / they's",
+            "I'am / he'are / we'is"
+          ],
+          "answer": "I'm / she's / they're",
+          "explanation": "am→'m，is→'s，are→'re。"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "badgeTop": "U",
+      "badgeBottom": "2",
+      "accentHex": "#008CB3",
+      "title": "单元2 礼貌请求与咖啡点单",
+      "summary": "入门：掌握 Could I get / Can I have 点餐与个性化偏好",
+      "sentences": [
+        {
+          "id": "u2_s1",
+          "en": "Could I get an iced oat latte, please?",
+          "zh": "可以给我来一杯冰燕麦拿铁吗？",
+          "segments": [
+            {
+              "text": "Could I get",
+              "grammarId": "g_could_get"
+            },
+            {
+              "text": "\nan iced oat latte,\n"
+            },
+            {
+              "text": "please",
+              "grammarId": "g_please"
+            },
+            {
+              "text": "?"
+            }
+          ]
+        },
+        {
+          "id": "u2_s2",
+          "en": "For here or to go? I'll take it to go, thanks.",
+          "zh": "在这里喝还是打包？我打包带走，谢谢。",
+          "segments": [
+            {
+              "text": "For here",
+              "grammarId": "g_here_togo"
+            },
+            {
+              "text": " or "
+            },
+            {
+              "text": "to go",
+              "grammarId": "g_here_togo"
+            },
+            {
+              "text": "?\n"
+            },
+            {
+              "text": "I'll take it",
+              "grammarId": "g_ill_take"
+            },
+            {
+              "text": " to go, thanks."
+            }
+          ]
+        },
+        {
+          "id": "u2_s3",
+          "en": "Make it half sweet with less ice, please.",
+          "zh": "请做成半糖少冰。",
+          "segments": [
+            {
+              "text": "Make it",
+              "grammarId": "g_custom"
+            },
+            {
+              "text": " half sweet\nwith less ice, "
+            },
+            {
+              "text": "please",
+              "grammarId": "g_please"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "grammarPoints": [
+        {
+          "id": "g_could_get",
+          "title": "Could I get / Can I have ...?",
+          "tag": "礼貌点单",
+          "explanation": "餐厅和咖啡店最地道的请求句式，比 I want... 柔和礼貌得多。名词单数前别忘冠词 a / an。",
+          "exampleEn": "Can I have a hot tea, please?",
+          "exampleZh": "可以给我一杯热茶吗？"
+        },
+        {
+          "id": "g_please",
+          "title": "句尾加 please 与谢谢",
+          "tag": "社交礼仪",
+          "explanation": "英语里发出请求时在句尾加 please（前加逗号），拿到东西说 thank you / thanks，表达更友好。",
+          "exampleEn": "A glass of water, please.",
+          "exampleZh": "请给我一杯水。"
+        },
+        {
+          "id": "g_here_togo",
+          "title": "For here or to go?",
+          "tag": "高频场景",
+          "explanation": "美式英语堂食用 for here，打包用 to go（英式常说 eat in or take away）。",
+          "exampleEn": "For here, please.",
+          "exampleZh": "在这里喝，谢谢。"
+        },
+        {
+          "id": "g_ill_take",
+          "title": "I'll take it / one",
+          "tag": "决定表达",
+          "explanation": "点餐或选定商品时用 I'll take... 表示“我就选这个/就要它了”。",
+          "exampleEn": "I'll take the blueberry muffin.",
+          "exampleZh": "我要那个蓝莓松饼。"
+        },
+        {
+          "id": "g_custom",
+          "title": "Make it + 要求 / with",
+          "tag": "定制偏好",
+          "explanation": "用 Make it... 补充杯型、甜度、温度；with 表示“加/带……”，no 表示“不要……”。",
+          "exampleEn": "Make it large with oat milk.",
+          "exampleZh": "请做成大杯并换燕麦奶。"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "u2_p1",
+          "en": "Less ice, half sweet.",
+          "zh": "少冰，半糖。",
+          "note": "饮品口味定制"
+        },
+        {
+          "id": "u2_p2",
+          "en": "Can I pay by card?",
+          "zh": "可以刷卡吗？",
+          "note": "结账常用语"
+        },
+        {
+          "id": "u2_p3",
+          "en": "No sugar, thanks.",
+          "zh": "不加糖，谢谢。",
+          "note": "无糖偏好"
+        },
+        {
+          "id": "u2_p4",
+          "en": "Do you have oat milk?",
+          "zh": "你们有燕麦奶吗？",
+          "note": "询问替代配料"
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "u2_q1",
+          "type": "fill",
+          "grammarId": "g_could_get",
+          "prompt": "填出更礼貌的点单情态动词：___ I get an iced latte, please?",
+          "answer": "Could",
+          "explanation": "Could I get...? 是最地道委婉的英文点单句型。",
+          "zh": "可以给我来一杯冰拿铁吗？"
+        },
+        {
+          "id": "u2_q2",
+          "type": "choice",
+          "grammarId": "g_here_togo",
+          "prompt": "店员问 “For here or to go?”，你想打包带走：",
+          "options": [
+            "To go, please.",
+            "Go home, please.",
+            "Yes, I go.",
+            "Here to."
+          ],
+          "answer": "To go, please.",
+          "explanation": "北美点单场景里 to go 表示打包外带。"
+        },
+        {
+          "id": "u2_q3",
+          "type": "choice",
+          "grammarId": "g_could_get",
+          "prompt": "想点一杯美式，哪句最礼貌自然？",
+          "options": [
+            "Can I have an Americano, please?",
+            "Give me Americano.",
+            "I want coffee now.",
+            "Bring Americano here."
+          ],
+          "answer": "Can I have an Americano, please?",
+          "explanation": "Can/Could I have...? + please 礼貌且地道。"
+        },
+        {
+          "id": "u2_q4",
+          "type": "fill",
+          "grammarId": "g_please",
+          "prompt": "补全句尾礼貌词：One cappuccino, ___.",
+          "answer": "please",
+          "explanation": "提出请求时句尾加 please 更礼貌。",
+          "zh": "请给我一杯卡布奇诺。"
+        },
+        {
+          "id": "u2_q5",
+          "type": "choice",
+          "grammarId": "g_custom",
+          "prompt": "“少冰半糖”用英文怎么说？",
+          "options": [
+            "Less ice, half sweet.",
+            "Small ice, fifty sugar.",
+            "No ice, all sweet.",
+            "More ice, half cold."
+          ],
+          "answer": "Less ice, half sweet.",
+          "explanation": "less ice 表示少冰，half sweet 表示半糖。"
+        },
+        {
+          "id": "u2_q6",
+          "type": "fill",
+          "grammarId": "g_here_togo",
+          "prompt": "补全堂食表达：For ___, please.",
+          "answer": "here",
+          "explanation": "for here 表示在店里堂食。",
+          "zh": "在这里喝（堂食），谢谢。"
+        },
+        {
+          "id": "u2_q7",
+          "type": "choice",
+          "grammarId": "g_ill_take",
+          "prompt": "决定了要买店员推荐的蛋糕，你可以说：",
+          "options": [
+            "I'll take it, thanks.",
+            "I take it yesterday.",
+            "I'm take this.",
+            "I taking one."
+          ],
+          "answer": "I'll take it, thanks.",
+          "explanation": "I'll take it 表示“我就要这个了”。"
+        },
+        {
+          "id": "u2_q8",
+          "type": "fill",
+          "grammarId": "g_custom",
+          "prompt": "补全定制杯型动词：___ it a large, please.",
+          "answer": "Make",
+          "explanation": "Make it + 杯型/口味 表示“请把它做成……”。",
+          "zh": "请做成大杯的。"
+        },
+        {
+          "id": "u2_q9",
+          "type": "choice",
+          "grammarId": "g_could_get",
+          "prompt": "在 iced oat latte 前应该用哪个冠词？",
+          "options": [
+            "an",
+            "a",
+            "the two",
+            "many"
+          ],
+          "answer": "an",
+          "explanation": "iced 以元音音素 /aɪ/ 开头，用冠词 an。"
+        },
+        {
+          "id": "u2_q10",
+          "type": "fill",
+          "grammarId": "g_custom",
+          "prompt": "填入表示“加/搭配”的介词：Coffee ___ oat milk, please.",
+          "answer": "with",
+          "explanation": "with 表示饮品中“加某种配料”。",
+          "zh": "请给我一杯加燕麦奶的咖啡。"
+        },
+        {
+          "id": "u2_q11",
+          "type": "choice",
+          "grammarId": "g_please",
+          "prompt": "结账想问“能刷卡吗？”，正确表达是：",
+          "options": [
+            "Can I pay by card?",
+            "Can I card pay?",
+            "Do I pay on card?",
+            "May I pay a card?"
+          ],
+          "answer": "Can I pay by card?",
+          "explanation": "pay by card 表示“用银行卡支付”。"
+        },
+        {
+          "id": "u2_q12",
+          "type": "fill",
+          "grammarId": "g_ill_take",
+          "prompt": "补全决定点单的动词：I'll ___ the croissant.",
+          "answer": "take",
+          "explanation": "I'll take + 餐品 表示“我要点这个”。",
+          "zh": "我要这个牛角包。"
+        },
+        {
+          "id": "u2_q13",
+          "type": "choice",
+          "grammarId": "g_here_togo",
+          "prompt": "在英国咖啡店，听到 “Take away?” 表示：",
+          "options": [
+            "要打包带走吗？",
+            "要加糖吗？",
+            "需要发票吗？",
+            "几个人用餐？"
+          ],
+          "answer": "要打包带走吗？",
+          "explanation": "英式英语中 take away 相当于美式的 to go。"
+        },
+        {
+          "id": "u2_q14",
+          "type": "choice",
+          "grammarId": "g_custom",
+          "prompt": "表达“不要奶油”，应该说：",
+          "options": [
+            "No cream, please.",
+            "Not cream, please.",
+            "Zero with cream.",
+            "Don't cream."
+          ],
+          "answer": "No cream, please.",
+          "explanation": "点单时常用 No + 配料名 表示去掉某配料。"
+        },
+        {
+          "id": "u2_q15",
+          "type": "fill",
+          "grammarId": "g_could_get",
+          "prompt": "补全点单常用动词：Could I ___ a glass of water?",
+          "answer": "have",
+          "explanation": "Could I have/get...? 均可礼貌索取物品。",
+          "zh": "可以给我一杯水吗？"
+        },
+        {
+          "id": "u2_q16",
+          "type": "choice",
+          "grammarId": "g_please",
+          "prompt": "店员递给你咖啡并说 “Here you go”，你应该回：",
+          "options": [
+            "Thank you!",
+            "Here you are too.",
+            "Never mind.",
+            "I'm sorry."
+          ],
+          "answer": "Thank you!",
+          "explanation": "别人递东西给你说 Here you go，回应 Thank you!。"
+        },
+        {
+          "id": "u2_q17",
+          "type": "fill",
+          "grammarId": "g_custom",
+          "prompt": "补全“热饮”形容词：One ___ chocolate, please.",
+          "answer": "hot",
+          "explanation": "hot chocolate 表示热巧克力。",
+          "zh": "请给我一杯热巧克力。"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "badgeTop": "U",
+      "badgeBottom": "3",
+      "accentHex": "#D97706",
+      "title": "单元3 一般现在时与日常作息",
+      "summary": "基础：三单动词加 -s、频率副词与 do/does 提问",
+      "sentences": [
+        {
+          "id": "u3_s1",
+          "en": "I usually wake up at seven, and she works nearby.",
+          "zh": "我通常七点起床，她就在附近上班。",
+          "segments": [
+            {
+              "text": "I "
+            },
+            {
+              "text": "usually",
+              "grammarId": "g_freq"
+            },
+            {
+              "text": " wake up at seven,\nand she "
+            },
+            {
+              "text": "works",
+              "grammarId": "g_third_s"
+            },
+            {
+              "text": " nearby."
+            }
+          ]
+        },
+        {
+          "id": "u3_s2",
+          "en": "He doesn't drink coffee after lunch.",
+          "zh": "他午饭后不喝咖啡。",
+          "segments": [
+            {
+              "text": "He "
+            },
+            {
+              "text": "doesn't drink",
+              "grammarId": "g_do_does"
+            },
+            {
+              "text": " coffee\nafter lunch."
+            }
+          ]
+        },
+        {
+          "id": "u3_s3",
+          "en": "Do you work on weekends? Sometimes I read at home.",
+          "zh": "你周末上班吗？有时候我在家看书。",
+          "segments": [
+            {
+              "text": "Do you work",
+              "grammarId": "g_do_does"
+            },
+            {
+              "text": " on weekends?\n"
+            },
+            {
+              "text": "Sometimes",
+              "grammarId": "g_freq"
+            },
+            {
+              "text": " I read at home."
+            }
+          ]
+        }
+      ],
+      "grammarPoints": [
+        {
+          "id": "g_third_s",
+          "title": "第三人称单数加 -s / -es",
+          "tag": "三单规则",
+          "explanation": "一般现在时描述习惯与事实时，he / she / it 后实义动词加 -s（work → works，live → lives；go → goes，watch → watches）。",
+          "exampleEn": "She watches the news every night.",
+          "exampleZh": "她每晚都会看新闻。"
+        },
+        {
+          "id": "g_do_does",
+          "title": "do / does 否定与疑问",
+          "tag": "助动词",
+          "explanation": "实义动词的疑问/否定借助 do / does（第三人称单数用 does），且后面动词恢复原形：Does he live here? / She doesn't like tea.",
+          "exampleEn": "Does he go to work by bus?",
+          "exampleZh": "他坐公交上班吗？"
+        },
+        {
+          "id": "g_freq",
+          "title": "频率副词位置",
+          "tag": "时间频率",
+          "explanation": "always / usually / often / sometimes / never 一般放在实义动词之前、be 动词之后。",
+          "exampleEn": "I often cook dinner at home.",
+          "exampleZh": "我经常在家做晚饭。"
+        },
+        {
+          "id": "g_time_prep",
+          "title": "at / on / in 时间介词",
+          "tag": "高频搭配",
+          "explanation": "具体时刻用 at（at 7:00）；星期与具体某天用 on（on Monday）；上午/月份/年份用 in（in the morning）。",
+          "exampleEn": "The meeting starts at nine on Friday.",
+          "exampleZh": "会议周五九点开始。"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "u3_p1",
+          "en": "Every morning.",
+          "zh": "每天早上。",
+          "note": "习惯频率"
+        },
+        {
+          "id": "u3_p2",
+          "en": "On weekdays.",
+          "zh": "在工作日。",
+          "note": "对比 on weekends"
+        },
+        {
+          "id": "u3_p3",
+          "en": "Take a short break.",
+          "zh": "短暂休息一下。",
+          "note": "作息常用短语"
+        },
+        {
+          "id": "u3_p4",
+          "en": "Work from home.",
+          "zh": "居家办公。",
+          "note": "职场日常"
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "u3_q1",
+          "type": "choice",
+          "grammarId": "g_third_s",
+          "prompt": "一般现在时，选择正确的动词形式：She ___ near the park.",
+          "options": [
+            "lives",
+            "live",
+            "living",
+            "is live"
+          ],
+          "answer": "lives",
+          "explanation": "主语 she 是第三人称单数，live 加 -s。"
+        },
+        {
+          "id": "u3_q2",
+          "type": "fill",
+          "grammarId": "g_do_does",
+          "prompt": "填入正确的助动词：___ you like spicy food?",
+          "answer": "Do",
+          "explanation": "主语 you 搭配助动词 Do。",
+          "zh": "你喜欢吃辣的吗？"
+        },
+        {
+          "id": "u3_q3",
+          "type": "fill",
+          "grammarId": "g_do_does",
+          "prompt": "补全第三人称否定助动词：He ___ drink coffee at night.",
+          "answer": "doesn't",
+          "explanation": "单数第三人称 he 的一般现在时否定用 doesn't。",
+          "zh": "他晚上不喝咖啡。"
+        },
+        {
+          "id": "u3_q4",
+          "type": "choice",
+          "grammarId": "g_time_prep",
+          "prompt": "在具体时刻 7:30 前应使用哪个介词？",
+          "options": [
+            "at",
+            "on",
+            "in",
+            "by"
+          ],
+          "answer": "at",
+          "explanation": "具体时间点用 at（at 7:30）。"
+        },
+        {
+          "id": "u3_q5",
+          "type": "choice",
+          "grammarId": "g_third_s",
+          "prompt": "填入正确形式：My brother ___ to the gym every Friday.",
+          "options": [
+            "goes",
+            "go",
+            "going",
+            "is go"
+          ],
+          "answer": "goes",
+          "explanation": "go 的第三人称单数是 goes。"
+        },
+        {
+          "id": "u3_q6",
+          "type": "fill",
+          "grammarId": "g_time_prep",
+          "prompt": "补全星期介词：I rest ___ Sundays.",
+          "answer": "on",
+          "explanation": "星期几前面固定用 on。",
+          "zh": "我周日休息。"
+        },
+        {
+          "id": "u3_q7",
+          "type": "choice",
+          "grammarId": "g_freq",
+          "prompt": "哪一句语序最自然正确？",
+          "options": [
+            "I usually walk to work.",
+            "I walk usually to work.",
+            "Usually I to work walk.",
+            "I to usually walk work."
+          ],
+          "answer": "I usually walk to work.",
+          "explanation": "频率副词 usually 放在实义动词 walk 前。"
+        },
+        {
+          "id": "u3_q8",
+          "type": "fill",
+          "grammarId": "g_do_does",
+          "prompt": "填入正确的疑问助动词：___ she live with her parents?",
+          "answer": "Does",
+          "explanation": "第三人称单数 she 用助动词 Does 提问。",
+          "zh": "她和父母住在一起吗？"
+        },
+        {
+          "id": "u3_q9",
+          "type": "choice",
+          "grammarId": "g_do_does",
+          "prompt": "在 Does he ___ English? 中，空白处应填：",
+          "options": [
+            "speak",
+            "speaks",
+            "speaking",
+            "spoke"
+          ],
+          "answer": "speak",
+          "explanation": "前面已有助动词 Does，后面动词必须用原形 speak。"
+        },
+        {
+          "id": "u3_q10",
+          "type": "fill",
+          "grammarId": "g_third_s",
+          "prompt": "填入 work 的三单形式：Anna ___ as a nurse.",
+          "answer": "works",
+          "explanation": "Anna 为第三人称单数，work 加 -s。",
+          "zh": "安娜是一名护士。"
+        },
+        {
+          "id": "u3_q11",
+          "type": "choice",
+          "grammarId": "g_freq",
+          "prompt": "表示“从不迟到”，最准确的表达是：",
+          "options": [
+            "He is never late.",
+            "He never is late.",
+            "He doesn't never late.",
+            "He late never is."
+          ],
+          "answer": "He is never late.",
+          "explanation": "频率副词放在 be 动词 is 之后。"
+        },
+        {
+          "id": "u3_q12",
+          "type": "fill",
+          "grammarId": "g_time_prep",
+          "prompt": "补全上午表达：I read ___ the morning.",
+          "answer": "in",
+          "explanation": "in the morning / afternoon / evening。",
+          "zh": "我早上读书。"
+        },
+        {
+          "id": "u3_q13",
+          "type": "choice",
+          "grammarId": "g_third_s",
+          "prompt": "watch 的第三人称单数形式是：",
+          "options": [
+            "watches",
+            "watchs",
+            "watching",
+            "watchies"
+          ],
+          "answer": "watches",
+          "explanation": "以 ch 结尾的动词三单加 -es。"
+        },
+        {
+          "id": "u3_q14",
+          "type": "fill",
+          "grammarId": "g_freq",
+          "prompt": "填入表示“经常”的副词：We ___ cook together.",
+          "answer": "often",
+          "explanation": "often 表示“经常”。",
+          "zh": "我们经常一起做饭。"
+        },
+        {
+          "id": "u3_q15",
+          "type": "choice",
+          "grammarId": "g_do_does",
+          "prompt": "否定句“他们不开车上班”正确说法是：",
+          "options": [
+            "They don't drive to work.",
+            "They doesn't drive to work.",
+            "They aren't drive to work.",
+            "They not drive to work."
+          ],
+          "answer": "They don't drive to work.",
+          "explanation": "复数主语 they 用 don't + 动词原形。"
+        },
+        {
+          "id": "u3_q16",
+          "type": "choice",
+          "grammarId": "g_time_prep",
+          "prompt": "“在周末”美式英语常用：",
+          "options": [
+            "on weekends",
+            "in weekends",
+            "at morning",
+            "for Monday"
+          ],
+          "answer": "on weekends",
+          "explanation": "美式常用 on weekends，英式常用 at weekends。"
+        },
+        {
+          "id": "u3_q17",
+          "type": "fill",
+          "grammarId": "g_third_s",
+          "prompt": "补全固定搭配介词：He works ___ a teacher.",
+          "answer": "as",
+          "explanation": "work as + 职业 表示“担任……职业”。",
+          "zh": "他是一名老师。"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "badgeTop": "U",
+      "badgeBottom": "4",
+      "accentHex": "#0F766E",
+      "title": "单元4 问路指路与城市出行",
+      "summary": "基础：礼貌搭话、方位介词与交通方式表达",
+      "sentences": [
+        {
+          "id": "u4_s1",
+          "en": "Excuse me, how do I get to the nearest subway?",
+          "zh": "打扰一下，去最近的地铁站怎么走？",
+          "segments": [
+            {
+              "text": "Excuse me",
+              "grammarId": "g_excuse"
+            },
+            {
+              "text": ",\n"
+            },
+            {
+              "text": "how do I get to",
+              "grammarId": "g_get_to"
+            },
+            {
+              "text": "\nthe nearest subway?"
+            }
+          ]
+        },
+        {
+          "id": "u4_s2",
+          "en": "Go straight for two blocks and turn left at the light.",
+          "zh": "直走两个街区，然后在红绿灯处左转。",
+          "segments": [
+            {
+              "text": "Go straight",
+              "grammarId": "g_imperative"
+            },
+            {
+              "text": " for two blocks\nand "
+            },
+            {
+              "text": "turn left",
+              "grammarId": "g_imperative"
+            },
+            {
+              "text": " at the light."
+            }
+          ]
+        },
+        {
+          "id": "u4_s3",
+          "en": "The bakery is right across from the park.",
+          "zh": "面包店就在公园正对面。",
+          "segments": [
+            {
+              "text": "The bakery is\nright "
+            },
+            {
+              "text": "across from",
+              "grammarId": "g_place_prep"
+            },
+            {
+              "text": " the park."
+            }
+          ]
+        }
+      ],
+      "grammarPoints": [
+        {
+          "id": "g_excuse",
+          "title": "Excuse me vs Sorry",
+          "tag": "礼貌起手",
+          "explanation": "向陌生人搭话、问路或请人让路时用 Excuse me；不小心撞到或犯错道歉才用 Sorry。",
+          "exampleEn": "Excuse me, is this seat taken?",
+          "exampleZh": "打扰一下，这个座位有人吗？"
+        },
+        {
+          "id": "g_get_to",
+          "title": "how do I get to + 地点?",
+          "tag": "问路句型",
+          "explanation": "最通用的问路句型。也可说 Where is the nearest...?（最近的……在哪？）。",
+          "exampleEn": "How do I get to the airport?",
+          "exampleZh": "去机场怎么走？"
+        },
+        {
+          "id": "g_imperative",
+          "title": "祈使句指路动词",
+          "tag": "指路表达",
+          "explanation": "指路直接用动词原形开头：Go straight（直走）、Turn left/right（左/右转）、Cross the street（过马路）。",
+          "exampleEn": "Turn right at the second corner.",
+          "exampleZh": "在第二个拐角右转。"
+        },
+        {
+          "id": "g_place_prep",
+          "title": "常用方位介词",
+          "tag": "空间方位",
+          "explanation": "next to（紧挨着）、across from（在对面）、between A and B（在 A 和 B 之间）、on the corner（在拐角处）。",
+          "exampleEn": "The bank is next to the café.",
+          "exampleZh": "银行就在咖啡店旁边。"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "u4_p1",
+          "en": "It's within walking distance.",
+          "zh": "步行就能到。",
+          "note": "说明距离很近"
+        },
+        {
+          "id": "u4_p2",
+          "en": "You can't miss it.",
+          "zh": "很显眼，肯定找得到。",
+          "note": "指路结尾常用"
+        },
+        {
+          "id": "u4_p3",
+          "en": "Take the subway.",
+          "zh": "坐地铁。",
+          "note": "交通方式"
+        },
+        {
+          "id": "u4_p4",
+          "en": "Get off at the next stop.",
+          "zh": "在下一站下车。",
+          "note": "乘车提醒"
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "u4_q1",
+          "type": "choice",
+          "grammarId": "g_excuse",
+          "prompt": "想礼貌叫住路人问路，开头该说什么？",
+          "options": [
+            "Excuse me",
+            "Watch out",
+            "Forget it",
+            "Never mind"
+          ],
+          "answer": "Excuse me",
+          "explanation": "向陌生人搭话或问路时用 Excuse me。"
+        },
+        {
+          "id": "u4_q2",
+          "type": "fill",
+          "grammarId": "g_get_to",
+          "prompt": "补全问路介词：How do I get ___ the train station?",
+          "answer": "to",
+          "explanation": "get to + 地点 表示“到达某地”。",
+          "zh": "去火车站怎么走？"
+        },
+        {
+          "id": "u4_q3",
+          "type": "fill",
+          "grammarId": "g_imperative",
+          "prompt": "补全“直走”副词：Go ___ for two blocks.",
+          "answer": "straight",
+          "explanation": "go straight 表示“直走”。",
+          "zh": "直走两个街区。"
+        },
+        {
+          "id": "u4_q4",
+          "type": "choice",
+          "grammarId": "g_place_prep",
+          "prompt": "表示“在公园正对面”用哪个短语？",
+          "options": [
+            "across from",
+            "next on",
+            "behind to",
+            "between at"
+          ],
+          "answer": "across from",
+          "explanation": "across from 表示“在……对面”。"
+        },
+        {
+          "id": "u4_q5",
+          "type": "choice",
+          "grammarId": "g_imperative",
+          "prompt": "“在拐角处右转”最准确的表达是：",
+          "options": [
+            "Turn right at the corner.",
+            "Go right on corner.",
+            "Take left at light.",
+            "Turn on right corner."
+          ],
+          "answer": "Turn right at the corner.",
+          "explanation": "turn right 表示右转，at the corner 表示在拐角处。"
+        },
+        {
+          "id": "u4_q6",
+          "type": "fill",
+          "grammarId": "g_place_prep",
+          "prompt": "补全“紧挨着”介词：The bank is next ___ the hotel.",
+          "answer": "to",
+          "explanation": "固定搭配 next to 表示“紧挨着”。",
+          "zh": "银行紧挨着酒店。"
+        },
+        {
+          "id": "u4_q7",
+          "type": "choice",
+          "grammarId": "g_get_to",
+          "prompt": "“最近的药店在哪里？”正确说法是：",
+          "options": [
+            "Where is the nearest pharmacy?",
+            "Where pharmacy is near?",
+            "How near is pharmacy?",
+            "What is nearest pharmacy?"
+          ],
+          "answer": "Where is the nearest pharmacy?",
+          "explanation": "the nearest + 地点 表示“最近的……”。"
+        },
+        {
+          "id": "u4_q8",
+          "type": "fill",
+          "grammarId": "g_imperative",
+          "prompt": "补全“左转”动词：___ left at the traffic light.",
+          "answer": "Turn",
+          "explanation": "Turn left 表示左转。",
+          "zh": "在红绿灯处左转。"
+        },
+        {
+          "id": "u4_q9",
+          "type": "choice",
+          "grammarId": "g_place_prep",
+          "prompt": "表示“在银行和书店之间”，应该填：The café is ___ the bank and the bookshop.",
+          "options": [
+            "between",
+            "across",
+            "among",
+            "next"
+          ],
+          "answer": "between",
+          "explanation": "两者之间用 between A and B。"
+        },
+        {
+          "id": "u4_q10",
+          "type": "fill",
+          "grammarId": "g_excuse",
+          "prompt": "补全搭话短语：___ me, does this bus stop downtown?",
+          "answer": "Excuse",
+          "explanation": "Excuse me 用于礼貌引起注意。",
+          "zh": "打扰一下，这趟公交去市中心吗？"
+        },
+        {
+          "id": "u4_q11",
+          "type": "choice",
+          "grammarId": "g_imperative",
+          "prompt": "“步行五分钟就到”应该说：",
+          "options": [
+            "It's a five-minute walk.",
+            "It walks five minute.",
+            "It has five minutes walking.",
+            "Walk is five minute."
+          ],
+          "answer": "It's a five-minute walk.",
+          "explanation": "a five-minute walk 表示步行五分钟的路程。"
+        },
+        {
+          "id": "u4_q12",
+          "type": "choice",
+          "grammarId": "g_get_to",
+          "prompt": "听到 “You can't miss it.” 说明这个地方：",
+          "options": [
+            "非常显眼很好找",
+            "已经关门了",
+            "需要坐很久车",
+            "今天修路进不去"
+          ],
+          "answer": "非常显眼很好找",
+          "explanation": "You can't miss it 是指路常用安慰语“绝对不会错过”。"
+        },
+        {
+          "id": "u4_q13",
+          "type": "fill",
+          "grammarId": "g_imperative",
+          "prompt": "补全“过马路”动词：___ the street at the zebra crossing.",
+          "answer": "Cross",
+          "explanation": "cross the street 表示过马路。",
+          "zh": "在斑马线处过马路。"
+        },
+        {
+          "id": "u4_q14",
+          "type": "choice",
+          "grammarId": "g_place_prep",
+          "prompt": "表示“坐地铁上班”，地道表达是：",
+          "options": [
+            "take the subway",
+            "ride subway on",
+            "get in subway by",
+            "make the subway"
+          ],
+          "answer": "take the subway",
+          "explanation": "take + the + 公共交通工具。"
+        },
+        {
+          "id": "u4_q15",
+          "type": "fill",
+          "grammarId": "g_place_prep",
+          "prompt": "补全“在……前面”：The bus stop is in ___ of the library.",
+          "answer": "front",
+          "explanation": "in front of 表示“在……外部前面”。",
+          "zh": "公交站在图书馆前面。"
+        },
+        {
+          "id": "u4_q16",
+          "type": "choice",
+          "grammarId": "g_imperative",
+          "prompt": "“在下一站下车”应该用：",
+          "options": [
+            "get off",
+            "get on",
+            "turn off",
+            "put off"
+          ],
+          "answer": "get off",
+          "explanation": "get on 上车，get off 下车。"
+        },
+        {
+          "id": "u4_q17",
+          "type": "choice",
+          "grammarId": "g_excuse",
+          "prompt": "不小心踩到别人的脚，应该先说：",
+          "options": [
+            "I'm so sorry!",
+            "Excuse me please.",
+            "How do you do?",
+            "You're welcome."
+          ],
+          "answer": "I'm so sorry!",
+          "explanation": "犯错致歉用 sorry，引起注意用 excuse me。"
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "badgeTop": "U",
+      "badgeBottom": "5",
+      "accentHex": "#C026D3",
+      "title": "单元5 购物询价与尺码支付",
+      "summary": "实用：How much / How many、指示代词与试穿砍价表达",
+      "sentences": [
+        {
+          "id": "u5_s1",
+          "en": "How much are these sneakers? They are on sale today.",
+          "zh": "这双运动鞋多少钱？它们今天打折。",
+          "segments": [
+            {
+              "text": "How much are",
+              "grammarId": "g_how_much"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "these",
+              "grammarId": "g_this_these"
+            },
+            {
+              "text": " sneakers?\nThey are "
+            },
+            {
+              "text": "on sale",
+              "grammarId": "g_sale"
+            },
+            {
+              "text": " today."
+            }
+          ]
+        },
+        {
+          "id": "u5_s2",
+          "en": "Can I try this jacket on in a medium?",
+          "zh": "我能试穿这件中号夹克吗？",
+          "segments": [
+            {
+              "text": "Can I "
+            },
+            {
+              "text": "try this jacket on",
+              "grammarId": "g_try_on"
+            },
+            {
+              "text": "\nin a medium?"
+            }
+          ]
+        },
+        {
+          "id": "u5_s3",
+          "en": "That's a bit too expensive. Do you have something cheaper?",
+          "zh": "那有点太贵了。你们有便宜一点的吗？",
+          "segments": [
+            {
+              "text": "That's a bit "
+            },
+            {
+              "text": "too expensive",
+              "grammarId": "g_too_adj"
+            },
+            {
+              "text": ".\nDo you have something cheaper?"
+            }
+          ]
+        }
+      ],
+      "grammarPoints": [
+        {
+          "id": "g_how_much",
+          "title": "How much is / are ...?",
+          "tag": "询价句型",
+          "explanation": "询问价格统一用 How much。单数商品配 is（How much is this bag?），复数如鞋/裤子配 are（How much are those jeans?）。",
+          "exampleEn": "How much is this scarf?",
+          "exampleZh": "这条围巾多少钱？"
+        },
+        {
+          "id": "g_this_these",
+          "title": "this / that / these / those",
+          "tag": "指示代词",
+          "explanation": "近处单数 this、复数 these；远处单数 that、复数 those。口语指着商品时特别高频。",
+          "exampleEn": "Do you have these in black?",
+          "exampleZh": "这款有黑色的吗？"
+        },
+        {
+          "id": "g_try_on",
+          "title": "try ... on（试穿）",
+          "tag": "动词短语",
+          "explanation": "try on 是可分短语：名词可放中间或后面，但代词 it / them 必须放中间（try it on）。",
+          "exampleEn": "Where can I try it on?",
+          "exampleZh": "我可以在哪试穿这件？"
+        },
+        {
+          "id": "g_sale",
+          "title": "on sale（打折促销）",
+          "tag": "高频短语",
+          "explanation": "on sale 表示“正在打折”；for sale 表示“待售”。20% off 表示打八折（减 20%）。",
+          "exampleEn": "Everything here is 30% off.",
+          "exampleZh": "这里所有商品打七折。"
+        },
+        {
+          "id": "g_too_adj",
+          "title": "too + 形容词（太……）",
+          "tag": "评价表达",
+          "explanation": "表示超出可接受程度：too big（太大）、too tight（太紧）、too expensive（太贵）。加 a bit 语气更委婉。",
+          "exampleEn": "These shoes are a bit too tight.",
+          "exampleZh": "这双鞋稍微有点紧。"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "u5_p1",
+          "en": "I'm just looking, thanks.",
+          "zh": "我先随便看看，谢谢。",
+          "note": "回应导购"
+        },
+        {
+          "id": "u5_p2",
+          "en": "It fits perfectly.",
+          "zh": "非常合身。",
+          "note": "试穿后评价"
+        },
+        {
+          "id": "u5_p3",
+          "en": "Do you take cash?",
+          "zh": "收现金吗？",
+          "note": "付款方式"
+        },
+        {
+          "id": "u5_p4",
+          "en": "Could I get a receipt?",
+          "zh": "能给我小票吗？",
+          "note": "索要凭证"
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "u5_q1",
+          "type": "choice",
+          "grammarId": "g_how_much",
+          "prompt": "问这双鞋多少钱，正确的表达是：",
+          "options": [
+            "How much are these shoes?",
+            "How many is these shoes?",
+            "How much is these shoes?",
+            "What money these shoes?"
+          ],
+          "answer": "How much are these shoes?",
+          "explanation": "shoes 是复数，询价用 How much are...?。"
+        },
+        {
+          "id": "u5_q2",
+          "type": "fill",
+          "grammarId": "g_try_on",
+          "prompt": "补全“试穿”副词：Can I try this shirt ___?",
+          "answer": "on",
+          "explanation": "try on 表示“试穿”。",
+          "zh": "我能试穿这件衬衫吗？"
+        },
+        {
+          "id": "u5_q3",
+          "type": "choice",
+          "grammarId": "g_sale",
+          "prompt": "英语里 “20% off” 相当于中文的：",
+          "options": [
+            "打八折",
+            "打两折",
+            "涨价 20%",
+            "满 20 减 2"
+          ],
+          "answer": "打八折",
+          "explanation": "off 是减掉的比例，减 20% 即付 80%，也就是八折。"
+        },
+        {
+          "id": "u5_q4",
+          "type": "fill",
+          "grammarId": "g_this_these",
+          "prompt": "填入近处复数指示代词：I like ___ sunglasses.",
+          "answer": "these",
+          "explanation": "sunglasses 为复数，近处用 these。",
+          "zh": "我喜欢这副太阳镜。"
+        },
+        {
+          "id": "u5_q5",
+          "type": "choice",
+          "grammarId": "g_try_on",
+          "prompt": "想试穿这件外套（用代词 it），正确语序是：",
+          "options": [
+            "Can I try it on?",
+            "Can I try on it?",
+            "Can I on try it?",
+            "Can it try on I?"
+          ],
+          "answer": "Can I try it on?",
+          "explanation": "代词宾语 it 必须夹在 try 和 on 中间。"
+        },
+        {
+          "id": "u5_q6",
+          "type": "fill",
+          "grammarId": "g_sale",
+          "prompt": "补全“打折”短语介词：These coats are ___ sale.",
+          "answer": "on",
+          "explanation": "on sale 表示正在打折促销。",
+          "zh": "这些外套正在打折。"
+        },
+        {
+          "id": "u5_q7",
+          "type": "choice",
+          "grammarId": "g_too_adj",
+          "prompt": "试穿后发现裤子太紧了，可以说：",
+          "options": [
+            "They are too tight.",
+            "They are very smalls.",
+            "They fit too tightly big.",
+            "They are tight too."
+          ],
+          "answer": "They are too tight.",
+          "explanation": "too + 形容词 tight 表示“太紧”。"
+        },
+        {
+          "id": "u5_q8",
+          "type": "fill",
+          "grammarId": "g_how_much",
+          "prompt": "补全询问数量的短语：How ___ apples do you want?",
+          "answer": "many",
+          "explanation": "可数名词复数数量用 how many，价格或不可数用 how much。",
+          "zh": "你想要多少个苹果？"
+        },
+        {
+          "id": "u5_q9",
+          "type": "choice",
+          "grammarId": "g_this_these",
+          "prompt": "指着远处架子上的一顶帽子，应该用：",
+          "options": [
+            "that hat",
+            "those hat",
+            "these hat",
+            "this hats"
+          ],
+          "answer": "that hat",
+          "explanation": "远处单数用 that。"
+        },
+        {
+          "id": "u5_q10",
+          "type": "fill",
+          "grammarId": "g_too_adj",
+          "prompt": "补全“太贵”副词：This watch is ___ expensive for me.",
+          "answer": "too",
+          "explanation": "too expensive 表示“太贵了”。",
+          "zh": "这块手表对我来说太贵了。"
+        },
+        {
+          "id": "u5_q11",
+          "type": "choice",
+          "grammarId": "g_sale",
+          "prompt": "导购问 “Can I help you?”，你想先自己逛逛：",
+          "options": [
+            "I'm just looking, thanks.",
+            "I look nothing, go away.",
+            "Yes, I am buy all.",
+            "No, I don't look."
+          ],
+          "answer": "I'm just looking, thanks.",
+          "explanation": "I'm just looking, thanks 是最礼貌常用的回应。"
+        },
+        {
+          "id": "u5_q12",
+          "type": "choice",
+          "grammarId": "g_how_much",
+          "prompt": "询问“你们有中号吗？”，最自然的是：",
+          "options": [
+            "Do you have this in a medium?",
+            "Do you have medium size?",
+            "Is this middle one?",
+            "Are you medium?"
+          ],
+          "answer": "Do you have this in a medium?",
+          "explanation": "in a + 尺码（small/medium/large）是地道购物说法。"
+        },
+        {
+          "id": "u5_q13",
+          "type": "fill",
+          "grammarId": "g_try_on",
+          "prompt": "补全表示“非常合身”的动词：This dress ___ perfectly.",
+          "answer": "fits",
+          "explanation": "fit 表示尺寸合身，主语单数用 fits。",
+          "zh": "这条连衣裙非常合身。"
+        },
+        {
+          "id": "u5_q14",
+          "type": "choice",
+          "grammarId": "g_sale",
+          "prompt": "“收据/小票”对应的英文单词是：",
+          "options": [
+            "receipt",
+            "recipe",
+            "record",
+            "repeat"
+          ],
+          "answer": "receipt",
+          "explanation": "receipt 是购物小票，recipe 是食谱。"
+        },
+        {
+          "id": "u5_q15",
+          "type": "fill",
+          "grammarId": "g_how_much",
+          "prompt": "补全询价词：How ___ is this backpack?",
+          "answer": "much",
+          "explanation": "询价统一用 How much。",
+          "zh": "这个双肩包多少钱？"
+        },
+        {
+          "id": "u5_q16",
+          "type": "choice",
+          "grammarId": "g_this_these",
+          "prompt": "“远处那几件毛衣”应该用：",
+          "options": [
+            "those sweaters",
+            "that sweaters",
+            "these sweaters",
+            "this sweater"
+          ],
+          "answer": "those sweaters",
+          "explanation": "远处复数用 those。"
+        },
+        {
+          "id": "u5_q17",
+          "type": "choice",
+          "grammarId": "g_too_adj",
+          "prompt": "想委婉说“稍微有点贵”，最自然的是：",
+          "options": [
+            "It's a bit too expensive.",
+            "It's very much money.",
+            "It's extremely cheap.",
+            "It costs too many."
+          ],
+          "answer": "It's a bit too expensive.",
+          "explanation": "a bit 柔和语气，表达“稍微有点”。"
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "badgeTop": "U",
+      "badgeBottom": "6",
+      "accentHex": "#0A56A6",
+      "title": "单元6 一般过去时与经历讲述",
+      "summary": "进阶：规则 -ed 与常见不规则动词、did 提问与否定",
+      "sentences": [
+        {
+          "id": "u6_s1",
+          "en": "What did you do yesterday? I visited a friend.",
+          "zh": "你昨天做了什么？我去拜访了一位朋友。",
+          "segments": [
+            {
+              "text": "What "
+            },
+            {
+              "text": "did you do",
+              "grammarId": "g_past_did"
+            },
+            {
+              "text": " yesterday?\nI "
+            },
+            {
+              "text": "visited",
+              "grammarId": "g_past_ed"
+            },
+            {
+              "text": " a friend."
+            }
+          ]
+        },
+        {
+          "id": "u6_s2",
+          "en": "We went to the beach and saw a beautiful sunset.",
+          "zh": "我们去了海边，还看到了很美的日落。",
+          "segments": [
+            {
+              "text": "We "
+            },
+            {
+              "text": "went",
+              "grammarId": "g_past_irreg"
+            },
+            {
+              "text": " to the beach\nand "
+            },
+            {
+              "text": "saw",
+              "grammarId": "g_past_irreg"
+            },
+            {
+              "text": " a beautiful sunset."
+            }
+          ]
+        },
+        {
+          "id": "u6_s3",
+          "en": "She didn't have time to finish the book last night.",
+          "zh": "她昨晚没时间把那本书看完。",
+          "segments": [
+            {
+              "text": "She "
+            },
+            {
+              "text": "didn't have",
+              "grammarId": "g_past_did"
+            },
+            {
+              "text": " time to finish\nthe book last night."
+            }
+          ]
+        }
+      ],
+      "grammarPoints": [
+        {
+          "id": "g_past_ed",
+          "title": "规则动词加 -ed",
+          "tag": "过去式规则",
+          "explanation": "大多数规则动词变过去式直接加 -ed（visit → visited，work → worked，watch → watched）。",
+          "exampleEn": "I watched a classic film last night.",
+          "exampleZh": "我昨晚看了一部经典电影。"
+        },
+        {
+          "id": "g_past_irreg",
+          "title": "高频不规则过去式",
+          "tag": "核心记忆",
+          "explanation": "高频动词需单独记忆：go → went，see → saw，have → had，eat → ate，buy → bought，take → took。",
+          "exampleEn": "We ate ramen after work.",
+          "exampleZh": "我们下班后吃了拉面。"
+        },
+        {
+          "id": "g_past_did",
+          "title": "did / didn't + 动词原形",
+          "tag": "疑问与否定",
+          "explanation": "过去时疑问句和否定句借助 did / didn't，其后的实义动词必须恢复原形（do 而不是 did，have 而不是 had）。",
+          "exampleEn": "Did you enjoy the concert?",
+          "exampleZh": "你喜欢那场音乐会吗？"
+        },
+        {
+          "id": "g_be_past",
+          "title": "was / were（be 动词过去式）",
+          "tag": "状态过去",
+          "explanation": "I / he / she / it 用 was；you / we / they 用 were。提问直接提前：Were you tired?。",
+          "exampleEn": "The weather was really nice yesterday.",
+          "exampleZh": "昨天的天气真不错。"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "u6_p1",
+          "en": "Two days ago.",
+          "zh": "两天前。",
+          "note": "过去时间状语"
+        },
+        {
+          "id": "u6_p2",
+          "en": "Last weekend.",
+          "zh": "上周末。",
+          "note": "不加介词 in/on"
+        },
+        {
+          "id": "u6_p3",
+          "en": "I had a great time.",
+          "zh": "我玩得很开心。",
+          "note": "总结经历"
+        },
+        {
+          "id": "u6_p4",
+          "en": "It was worth it.",
+          "zh": "这趟很值。",
+          "note": "正面评价"
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "u6_q1",
+          "type": "fill",
+          "grammarId": "g_past_did",
+          "prompt": "补全过去时疑问助动词：What ___ you do yesterday?",
+          "answer": "did",
+          "explanation": "询问昨天发生的事情用过去时助动词 did。",
+          "zh": "你昨天做了什么？"
+        },
+        {
+          "id": "u6_q2",
+          "type": "choice",
+          "grammarId": "g_past_irreg",
+          "prompt": "go 的一般过去式是：",
+          "options": [
+            "went",
+            "goed",
+            "gone",
+            "going"
+          ],
+          "answer": "went",
+          "explanation": "go 是不规则动词，过去式为 went。"
+        },
+        {
+          "id": "u6_q3",
+          "type": "fill",
+          "grammarId": "g_past_irreg",
+          "prompt": "填入 see 的过去式：We ___ an amazing show.",
+          "answer": "saw",
+          "explanation": "see 的过去式为 saw。",
+          "zh": "我们看了一场很棒的演出。"
+        },
+        {
+          "id": "u6_q4",
+          "type": "choice",
+          "grammarId": "g_past_did",
+          "prompt": "哪一句正确表达“她昨晚没来”？",
+          "options": [
+            "She didn't come last night.",
+            "She didn't came last night.",
+            "She doesn't came last night.",
+            "She not come last night."
+          ],
+          "answer": "She didn't come last night.",
+          "explanation": "didn't 后必须接动词原形 come。"
+        },
+        {
+          "id": "u6_q5",
+          "type": "fill",
+          "grammarId": "g_be_past",
+          "prompt": "填入 be 动词过去式：Yesterday ___ very cold.",
+          "answer": "was",
+          "explanation": "单数主语 yesterday 搭配 was。",
+          "zh": "昨天非常冷。"
+        },
+        {
+          "id": "u6_q6",
+          "type": "choice",
+          "grammarId": "g_past_ed",
+          "prompt": "visit 的过去式是：",
+          "options": [
+            "visited",
+            "visitd",
+            "visitted",
+            "visitting"
+          ],
+          "answer": "visited",
+          "explanation": "规则动词 visit 直接加 -ed。"
+        },
+        {
+          "id": "u6_q7",
+          "type": "fill",
+          "grammarId": "g_past_irreg",
+          "prompt": "填入 eat 的过去式：I ___ noodles for lunch.",
+          "answer": "ate",
+          "explanation": "eat 的过去式是不规则形式 ate。",
+          "zh": "我午饭吃了面条。"
+        },
+        {
+          "id": "u6_q8",
+          "type": "choice",
+          "grammarId": "g_be_past",
+          "prompt": "选择正确的 be 动词过去式：___ they at the party?",
+          "options": [
+            "Were",
+            "Was",
+            "Are",
+            "Did"
+          ],
+          "answer": "Were",
+          "explanation": "复数主语 they 过去时用 Were。"
+        },
+        {
+          "id": "u6_q9",
+          "type": "fill",
+          "grammarId": "g_past_did",
+          "prompt": "补全否定助动词：I ___ buy anything there.",
+          "answer": "didn't",
+          "explanation": "一般过去时否定用 didn't + 动词原形。",
+          "zh": "我在那里什么也没买。"
+        },
+        {
+          "id": "u6_q10",
+          "type": "choice",
+          "grammarId": "g_past_irreg",
+          "prompt": "buy（买）的过去式是：",
+          "options": [
+            "bought",
+            "buyed",
+            "buied",
+            "brought"
+          ],
+          "answer": "bought",
+          "explanation": "buy → bought（注意带 r 的 brought 是 bring 的过去式）。"
+        },
+        {
+          "id": "u6_q11",
+          "type": "fill",
+          "grammarId": "g_past_irreg",
+          "prompt": "填入 take 的过去式：He ___ a lot of photos.",
+          "answer": "took",
+          "explanation": "take 的过去式为 took。",
+          "zh": "他拍了很多照片。"
+        },
+        {
+          "id": "u6_q12",
+          "type": "choice",
+          "grammarId": "g_past_did",
+          "prompt": "在 Did you ___ the movie? 中，应该填：",
+          "options": [
+            "like",
+            "liked",
+            "likes",
+            "liking"
+          ],
+          "answer": "like",
+          "explanation": "助动词 Did 已体现过去时，后面动词用原形 like。"
+        },
+        {
+          "id": "u6_q13",
+          "type": "fill",
+          "grammarId": "g_past_ed",
+          "prompt": "填入“三天前”的英文词：We met three days ___.",
+          "answer": "ago",
+          "explanation": "时间段 + ago 表示“……之前”。",
+          "zh": "我们是三天前见面的。"
+        },
+        {
+          "id": "u6_q14",
+          "type": "choice",
+          "grammarId": "g_past_irreg",
+          "prompt": "“我昨天玩得很开心”地道说法是：",
+          "options": [
+            "I had a great time yesterday.",
+            "I played very happy yesterday.",
+            "I have a great time yesterday.",
+            "I did a happy time yesterday."
+          ],
+          "answer": "I had a great time yesterday.",
+          "explanation": "have a great time 过去式为 had a great time。"
+        },
+        {
+          "id": "u6_q15",
+          "type": "choice",
+          "grammarId": "g_be_past",
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "She was busy last Monday.",
+            "She were busy last Monday.",
+            "She was busy in last Monday.",
+            "She is busy last Monday."
+          ],
+          "answer": "She was busy last Monday.",
+          "explanation": "last Monday 前不加介词，she 配 was。"
+        },
+        {
+          "id": "u6_q16",
+          "type": "fill",
+          "grammarId": "g_past_ed",
+          "prompt": "填入 work 的过去式：He ___ late last Friday.",
+          "answer": "worked",
+          "explanation": "规则动词 work 加 -ed。",
+          "zh": "他上周五加班到很晚。"
+        },
+        {
+          "id": "u6_q17",
+          "type": "choice",
+          "grammarId": "g_past_irreg",
+          "prompt": "make（制作）的过去式是：",
+          "options": [
+            "made",
+            "maked",
+            "makeed",
+            "mad"
+          ],
+          "answer": "made",
+          "explanation": "make 的过去式是不规则形式 made。"
+        }
+      ]
+    },
+    {
+      "id": "u7",
+      "badgeTop": "U",
+      "badgeBottom": "7",
+      "accentHex": "#0284C7",
+      "title": "单元7 将来打算与周末邀约",
+      "summary": "进阶：对比 be going to 与 will，学会自然邀约与委婉拒绝",
+      "sentences": [
+        {
+          "id": "u7_s1",
+          "en": "I'm going to try a new bookshop downtown this Saturday.",
+          "zh": "我打算这周六去市中心一家新开的书店逛逛。",
+          "segments": [
+            {
+              "text": "I'm "
+            },
+            {
+              "text": "going to try",
+              "grammarId": "g_going_to"
+            },
+            {
+              "text": "\na new bookshop downtown\nthis Saturday."
+            }
+          ]
+        },
+        {
+          "id": "u7_s2",
+          "en": "Are you free tomorrow evening? I'll book a table for two.",
+          "zh": "你明晚有空吗？我来订一张双人桌。",
+          "segments": [
+            {
+              "text": "Are you free",
+              "grammarId": "g_invite"
+            },
+            {
+              "text": " tomorrow evening?\n"
+            },
+            {
+              "text": "I'll book",
+              "grammarId": "g_will"
+            },
+            {
+              "text": " a table for two."
+            }
+          ]
+        },
+        {
+          "id": "u7_s3",
+          "en": "Sounds like a plan! I'll text you when I arrive.",
+          "zh": "听起来很棒，就这么定了！我到了发消息给你。",
+          "segments": [
+            {
+              "text": "Sounds like a plan",
+              "grammarId": "g_reply"
+            },
+            {
+              "text": "!\n"
+            },
+            {
+              "text": "I'll text you",
+              "grammarId": "g_will"
+            },
+            {
+              "text": " when I arrive."
+            }
+          ]
+        }
+      ],
+      "grammarPoints": [
+        {
+          "id": "g_going_to",
+          "title": "be going to + 动词原形",
+          "tag": "事前计划",
+          "explanation": "表示“早就打算或计划好要做某事”。注意别漏掉 be 动词，且后面接动词原形。",
+          "exampleEn": "We're going to hike next Sunday.",
+          "exampleZh": "我们打算下周日去徒步。"
+        },
+        {
+          "id": "g_will",
+          "title": "will / 'll + 动词原形",
+          "tag": "临时决定",
+          "explanation": "常用于说话当下临时作出的决定、主动帮忙或承诺（如 I'll carry it / I'll call you later）。否定为 won't。",
+          "exampleEn": "Hold on, I'll grab my jacket.",
+          "exampleZh": "等一下，我去拿件外套。"
+        },
+        {
+          "id": "g_invite",
+          "title": "Are you free ...? / Would you like to ...?",
+          "tag": "发起邀约",
+          "explanation": "先确认对方是否有空（Are you free...），再用 Would you like to + 动词原形 发出礼貌邀约。",
+          "exampleEn": "Would you like to grab lunch together?",
+          "exampleZh": "要不要一起吃个午饭？"
+        },
+        {
+          "id": "g_reply",
+          "title": "答应与委婉拒绝",
+          "tag": "社交回应",
+          "explanation": "爽快答应：Sounds like a plan! / Count me in!；委婉拒绝：Maybe next time. / I'd love to, but I'm busy.",
+          "exampleEn": "I'd love to, but I have a class tonight.",
+          "exampleZh": "我很想去，但我今晚有课。"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "u7_p1",
+          "en": "Sounds like a plan!",
+          "zh": "听起来不错，就这么定了！",
+          "note": "爽快答应"
+        },
+        {
+          "id": "u7_p2",
+          "en": "Count me in!",
+          "zh": "算我一个！",
+          "note": "积极参与"
+        },
+        {
+          "id": "u7_p3",
+          "en": "Maybe next time.",
+          "zh": "下次吧。",
+          "note": "委婉拒绝"
+        },
+        {
+          "id": "u7_p4",
+          "en": "Let's play it by ear.",
+          "zh": "到时候看情况吧。",
+          "note": "灵活安排"
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "u7_q1",
+          "type": "choice",
+          "grammarId": "g_going_to",
+          "prompt": "表达“我打算明天去游泳”，最准确的是：",
+          "options": [
+            "I'm going to swim tomorrow.",
+            "I'm going swim tomorrow.",
+            "I go to swimming tomorrow.",
+            "I am swim tomorrow."
+          ],
+          "answer": "I'm going to swim tomorrow.",
+          "explanation": "be going to + 动词原形 表示计划好的将来动作。"
+        },
+        {
+          "id": "u7_q2",
+          "type": "fill",
+          "grammarId": "g_going_to",
+          "prompt": "补全计划句型介词：We are going ___ visit Kyoto.",
+          "answer": "to",
+          "explanation": "固定结构 be going to + 动词原形。",
+          "zh": "我们打算去京都玩。"
+        },
+        {
+          "id": "u7_q3",
+          "type": "choice",
+          "grammarId": "g_will",
+          "prompt": "听到电话响了，你立刻说“我去接”，最自然的是：",
+          "options": [
+            "I'll get it.",
+            "I'm going to get it yesterday.",
+            "I got it tomorrow.",
+            "I'm getting to it."
+          ],
+          "answer": "I'll get it.",
+          "explanation": "当场临时决定主动去做某事用 will（缩写 'll）。"
+        },
+        {
+          "id": "u7_q4",
+          "type": "fill",
+          "grammarId": "g_will",
+          "prompt": "填入 will 的否定缩写：Don't worry, I ___ forget.",
+          "answer": "won't",
+          "explanation": "will not 缩写为 won't。",
+          "zh": "别担心，我不会忘的。"
+        },
+        {
+          "id": "u7_q5",
+          "type": "choice",
+          "grammarId": "g_invite",
+          "prompt": "想礼貌邀约同事一起喝咖啡，哪句最地道？",
+          "options": [
+            "Would you like to grab coffee?",
+            "Do you want go coffee?",
+            "Would you liking coffee?",
+            "Let go coffee you?"
+          ],
+          "answer": "Would you like to grab coffee?",
+          "explanation": "Would you like to + 动词原形 是礼貌邀约句型。"
+        },
+        {
+          "id": "u7_q6",
+          "type": "fill",
+          "grammarId": "g_invite",
+          "prompt": "补全询问是否有空的形容词：Are you ___ this weekend?",
+          "answer": "free",
+          "explanation": "Are you free...? 表示“你有空吗？”。",
+          "zh": "你这周末有空吗？"
+        },
+        {
+          "id": "u7_q7",
+          "type": "choice",
+          "grammarId": "g_reply",
+          "prompt": "朋友提议周末野餐，你想爽快答应，可以说：",
+          "options": [
+            "Sounds like a plan!",
+            "Never mind.",
+            "Excuse me.",
+            "It doesn't matter."
+          ],
+          "answer": "Sounds like a plan!",
+          "explanation": "Sounds like a plan! 表示“就这么定了”。"
+        },
+        {
+          "id": "u7_q8",
+          "type": "fill",
+          "grammarId": "g_going_to",
+          "prompt": "补全缺少的 be 动词：She ___ going to move next month.",
+          "answer": "is",
+          "explanation": "主语 she 搭配 is going to。",
+          "zh": "她打算下个月搬家。"
+        },
+        {
+          "id": "u7_q9",
+          "type": "choice",
+          "grammarId": "g_reply",
+          "prompt": "以下哪句是委婉拒绝邀约的礼貌说法？",
+          "options": [
+            "I'd love to, but I'm busy.",
+            "No, I hate plans.",
+            "I won't go with you.",
+            "Busy! Bye."
+          ],
+          "answer": "I'd love to, but I'm busy.",
+          "explanation": "先表达意愿 I'd love to，再以 but 说明原因最礼貌。"
+        },
+        {
+          "id": "u7_q10",
+          "type": "fill",
+          "grammarId": "g_will",
+          "prompt": "补全承诺用助动词：I ___ send you the photos tonight.",
+          "answer": "will",
+          "explanation": "will 用于承诺将来会做的事。",
+          "zh": "我今晚把照片发给你。"
+        },
+        {
+          "id": "u7_q11",
+          "type": "choice",
+          "grammarId": "g_going_to",
+          "prompt": "在 Are they going to ___ a car? 中，空白处填：",
+          "options": [
+            "rent",
+            "rented",
+            "renting",
+            "rents"
+          ],
+          "answer": "rent",
+          "explanation": "be going to 后接动词原形 rent。"
+        },
+        {
+          "id": "u7_q12",
+          "type": "fill",
+          "grammarId": "g_reply",
+          "prompt": "补全“算我一个”短语：Count me ___!",
+          "answer": "in",
+          "explanation": "Count me in 表示“算我一个/我要参加”。",
+          "zh": "算我一个！"
+        },
+        {
+          "id": "u7_q13",
+          "type": "choice",
+          "grammarId": "g_will",
+          "prompt": "在 “I'll call you when I ___ home.” 中，按英语规则填：",
+          "options": [
+            "get",
+            "will get",
+            "got",
+            "getting"
+          ],
+          "answer": "get",
+          "explanation": "when 引导的时间状语从句中用一般现在时表示将来。"
+        },
+        {
+          "id": "u7_q14",
+          "type": "choice",
+          "grammarId": "g_invite",
+          "prompt": "表示“我们周五见吧”，最地道的是：",
+          "options": [
+            "Let's meet up on Friday.",
+            "Let's to meet in Friday.",
+            "We let meet Friday.",
+            "Let meeting Friday."
+          ],
+          "answer": "Let's meet up on Friday.",
+          "explanation": "Let's + 动词原形 表示提议一起做某事。"
+        },
+        {
+          "id": "u7_q15",
+          "type": "fill",
+          "grammarId": "g_reply",
+          "prompt": "补全委婉拒绝：Maybe ___ time.",
+          "answer": "next",
+          "explanation": "Maybe next time 表示“也许下次吧”。",
+          "zh": "也许下次吧。"
+        },
+        {
+          "id": "u7_q16",
+          "type": "choice",
+          "grammarId": "g_will",
+          "prompt": "哪句正确表示“明天下雨的话我们就改期”？",
+          "options": [
+            "If it rains, we'll reschedule.",
+            "If it will rain, we reschedule.",
+            "If rains, we rescheduled.",
+            "If it rained, we'll reschedule."
+          ],
+          "answer": "If it rains, we'll reschedule.",
+          "explanation": "主将从现：if 从句用一般现在时，主句用 will。"
+        },
+        {
+          "id": "u7_q17",
+          "type": "fill",
+          "grammarId": "g_going_to",
+          "prompt": "补全将来时间表达：I'm leaving for Beijing ___ Monday.",
+          "answer": "next",
+          "explanation": "next Monday 表示“下周一”（前不加介词）。",
+          "zh": "我下周一出发去北京。"
+        }
+      ]
+    },
+    {
+      "id": "u8",
+      "badgeTop": "U",
+      "badgeBottom": "8",
+      "accentHex": "#EA580C",
+      "title": "单元8 比较级、最高级与观点",
+      "summary": "表达：更……/最……的规则变形，自然地对比选项并给出看法",
+      "sentences": [
+        {
+          "id": "u8_s1",
+          "en": "The subway is faster and cheaper than taking a taxi.",
+          "zh": "坐地铁比打车更快也更便宜。",
+          "segments": [
+            {
+              "text": "The subway is "
+            },
+            {
+              "text": "faster",
+              "grammarId": "g_comp_er"
+            },
+            {
+              "text": "\nand cheaper "
+            },
+            {
+              "text": "than",
+              "grammarId": "g_comp_er"
+            },
+            {
+              "text": " taking a taxi."
+            }
+          ]
+        },
+        {
+          "id": "u8_s2",
+          "en": "This café is more comfortable than the one upstairs.",
+          "zh": "这家咖啡店比楼上那家更舒服。",
+          "segments": [
+            {
+              "text": "This café is "
+            },
+            {
+              "text": "more comfortable",
+              "grammarId": "g_comp_more"
+            },
+            {
+              "text": "\nthan the one upstairs."
+            }
+          ]
+        },
+        {
+          "id": "u8_s3",
+          "en": "In my opinion, autumn is the best season to visit.",
+          "zh": "在我看来，秋天是来游玩的最好季节。",
+          "segments": [
+            {
+              "text": "In my opinion",
+              "grammarId": "g_opinion"
+            },
+            {
+              "text": ", autumn is\n"
+            },
+            {
+              "text": "the best",
+              "grammarId": "g_super"
+            },
+            {
+              "text": " season to visit."
+            }
+          ]
+        }
+      ],
+      "grammarPoints": [
+        {
+          "id": "g_comp_er",
+          "title": "短形容词比较级 -er + than",
+          "tag": "比较级",
+          "explanation": "单音节及部分双音节词加 -er（fast → faster，cheap → cheaper，big → bigger），搭配 than 引出对比对象。",
+          "exampleEn": "Today is warmer than yesterday.",
+          "exampleZh": "今天比昨天暖和。"
+        },
+        {
+          "id": "g_comp_more",
+          "title": "长形容词比较级 more + 形容词",
+          "tag": "多音节",
+          "explanation": "三个及以上音节或部分双音节词用 more + 原级（more comfortable，more expensive），不要写成 more faster。",
+          "exampleEn": "This laptop is more reliable.",
+          "exampleZh": "这台笔记本更可靠。"
+        },
+        {
+          "id": "g_super",
+          "title": "最高级 the + -est / most / best",
+          "tag": "最高级",
+          "explanation": "三者及以上比较用最高级，前面通常加 the：the fastest，the most popular，以及不规则变化 good → better → the best。",
+          "exampleEn": "It's the best coffee in town.",
+          "exampleZh": "这是城里最好喝的咖啡。"
+        },
+        {
+          "id": "g_opinion",
+          "title": "表达观点与赞同",
+          "tag": "交流技巧",
+          "explanation": "常用起手：I think... / In my opinion... / To be honest...；表示一样好：as + 原级 + as。",
+          "exampleEn": "This route is just as quick as the highway.",
+          "exampleZh": "这条路线和高速一样快。"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "u8_p1",
+          "en": "To be honest...",
+          "zh": "说实话……",
+          "note": "引出真实看法"
+        },
+        {
+          "id": "u8_p2",
+          "en": "Much better!",
+          "zh": "好多了！",
+          "note": "much 修饰比较级"
+        },
+        {
+          "id": "u8_p3",
+          "en": "As soon as possible.",
+          "zh": "越快越好。",
+          "note": "as...as 结构"
+        },
+        {
+          "id": "u8_p4",
+          "en": "I see your point.",
+          "zh": "我理解你的观点。",
+          "note": "礼貌讨论"
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "u8_q1",
+          "type": "fill",
+          "grammarId": "g_comp_er",
+          "prompt": "补全比较级连接词：The train is faster ___ the bus.",
+          "answer": "than",
+          "explanation": "比较级后面用 than 引出比较对象。",
+          "zh": "火车比公交车更快。"
+        },
+        {
+          "id": "u8_q2",
+          "type": "choice",
+          "grammarId": "g_comp_more",
+          "prompt": "comfortable（舒服的）的比较级是：",
+          "options": [
+            "more comfortable",
+            "comfortabler",
+            "most comfortable",
+            "much comfortabler"
+          ],
+          "answer": "more comfortable",
+          "explanation": "多音节形容词比较级前加 more。"
+        },
+        {
+          "id": "u8_q3",
+          "type": "fill",
+          "grammarId": "g_super",
+          "prompt": "填入 good 的最高级：This is the ___ book I read this year.",
+          "answer": "best",
+          "explanation": "good → better → the best。",
+          "zh": "这是我今年读过最好的书。"
+        },
+        {
+          "id": "u8_q4",
+          "type": "choice",
+          "grammarId": "g_comp_er",
+          "prompt": "big 的正确比较级拼写是：",
+          "options": [
+            "bigger",
+            "biger",
+            "more big",
+            "biggest"
+          ],
+          "answer": "bigger",
+          "explanation": "重读闭音节单音节词需双写尾字母加 -er。"
+        },
+        {
+          "id": "u8_q5",
+          "type": "choice",
+          "grammarId": "g_comp_more",
+          "prompt": "下面哪一句的语法完全正确？",
+          "options": [
+            "It's much better now.",
+            "It's more better now.",
+            "It's very better now.",
+            "It's best than before."
+          ],
+          "answer": "It's much better now.",
+          "explanation": "修饰比较级用 much / a bit / a lot，不能用 very 或 more。"
+        },
+        {
+          "id": "u8_q6",
+          "type": "fill",
+          "grammarId": "g_opinion",
+          "prompt": "补全“在我看来”介词：___ my opinion, we should leave early.",
+          "answer": "In",
+          "explanation": "固定短语 In my opinion。",
+          "zh": "在我看来，我们应该早点出发。"
+        },
+        {
+          "id": "u8_q7",
+          "type": "choice",
+          "grammarId": "g_super",
+          "prompt": "“城里最受欢迎的餐厅”应该表达为：",
+          "options": [
+            "the most popular restaurant",
+            "the popularest restaurant",
+            "most popularer restaurant",
+            "a more popular restaurant"
+          ],
+          "answer": "the most popular restaurant",
+          "explanation": "多音节最高级用 the most + 原级。"
+        },
+        {
+          "id": "u8_q8",
+          "type": "fill",
+          "grammarId": "g_opinion",
+          "prompt": "补全同级比较结构：She runs as fast ___ I do.",
+          "answer": "as",
+          "explanation": "as + 形容词/副词原级 + as 表示“和……一样”。",
+          "zh": "她跑得和我一样快。"
+        },
+        {
+          "id": "u8_q9",
+          "type": "choice",
+          "grammarId": "g_super",
+          "prompt": "bad（坏的）的比较级和最高级分别是：",
+          "options": [
+            "worse / the worst",
+            "badder / the baddest",
+            "more bad / the most bad",
+            "less / the least"
+          ],
+          "answer": "worse / the worst",
+          "explanation": "bad 是不规则变化：bad → worse → the worst。"
+        },
+        {
+          "id": "u8_q10",
+          "type": "fill",
+          "grammarId": "g_comp_er",
+          "prompt": "填入 cheap 的比较级：Cooking at home is ___ than eating out.",
+          "answer": "cheaper",
+          "explanation": "单音节词 cheap 直接加 -er。",
+          "zh": "在家做饭比外面吃更便宜。"
+        },
+        {
+          "id": "u8_q11",
+          "type": "choice",
+          "grammarId": "g_comp_er",
+          "prompt": "easy（简单的）的比较级拼写是：",
+          "options": [
+            "easier",
+            "easyer",
+            "more easy",
+            "easiest"
+          ],
+          "answer": "easier",
+          "explanation": "辅音字母 + y 结尾，变 y 为 i 加 -er。"
+        },
+        {
+          "id": "u8_q12",
+          "type": "fill",
+          "grammarId": "g_super",
+          "prompt": "补全最高级前的冠词：Mount Everest is ___ highest mountain.",
+          "answer": "the",
+          "explanation": "形容词最高级前通常要加定冠词 the。",
+          "zh": "珠穆朗玛峰是最高的山。"
+        },
+        {
+          "id": "u8_q13",
+          "type": "choice",
+          "grammarId": "g_opinion",
+          "prompt": "礼貌回应他人不同意见时可以说：",
+          "options": [
+            "I see your point.",
+            "You are totally wrong.",
+            "That's stupid.",
+            "Shut up."
+          ],
+          "answer": "I see your point.",
+          "explanation": "I see your point 表示“我理解你的角度”。"
+        },
+        {
+          "id": "u8_q14",
+          "type": "fill",
+          "grammarId": "g_comp_more",
+          "prompt": "补全多音节比较级副词：This task is ___ difficult than I thought.",
+          "answer": "more",
+          "explanation": "difficult 为多音节词，比较级用 more difficult。",
+          "zh": "这个任务比我想象的更难。"
+        },
+        {
+          "id": "u8_q15",
+          "type": "choice",
+          "grammarId": "g_comp_er",
+          "prompt": "表示“稍微快一点”，正确说法是：",
+          "options": [
+            "a little faster",
+            "very faster",
+            "more faster",
+            "much fast"
+          ],
+          "answer": "a little faster",
+          "explanation": "a little / a bit + 比较级 表示“稍微……一点”。"
+        },
+        {
+          "id": "u8_q16",
+          "type": "choice",
+          "grammarId": "g_super",
+          "prompt": "“这是我吃过最好吃的披萨”应说：",
+          "options": [
+            "It's the best pizza I've ever had.",
+            "It's better pizza I had.",
+            "It's most good pizza.",
+            "It's the goodest pizza."
+          ],
+          "answer": "It's the best pizza I've ever had.",
+          "explanation": "the best + 名词 + I've ever had 是非常地道的赞美句式。"
+        },
+        {
+          "id": "u8_q17",
+          "type": "fill",
+          "grammarId": "g_opinion",
+          "prompt": "补全“说实话”短语：To be ___, I prefer tea.",
+          "answer": "honest",
+          "explanation": "To be honest 表示“说实话/老实说”。",
+          "zh": "说实话，我更喜欢喝茶。"
+        }
+      ]
+    },
+    {
+      "id": "u9",
+      "badgeTop": "U",
+      "badgeBottom": "9",
+      "accentHex": "#16A34A",
+      "title": "单元9 现在完成时与人生体验",
+      "summary": "突破：have/has done、ever/never 与 since/for 持续时长",
+      "sentences": [
+        {
+          "id": "u9_s1",
+          "en": "Have you ever visited Japan? No, I've never been there.",
+          "zh": "你曾经去过日本吗？没有，我从没去过。",
+          "segments": [
+            {
+              "text": "Have you ever",
+              "grammarId": "g_ever_never"
+            },
+            {
+              "text": " visited Japan?\nNo, I've "
+            },
+            {
+              "text": "never been",
+              "grammarId": "g_been_gone"
+            },
+            {
+              "text": " there."
+            }
+          ]
+        },
+        {
+          "id": "u9_s2",
+          "en": "She has lived in Shanghai since 2021.",
+          "zh": "她从 2021 年起就一直住在上海。",
+          "segments": [
+            {
+              "text": "She "
+            },
+            {
+              "text": "has lived",
+              "grammarId": "g_perf_form"
+            },
+            {
+              "text": " in Shanghai\n"
+            },
+            {
+              "text": "since",
+              "grammarId": "g_since_for"
+            },
+            {
+              "text": " 2021."
+            }
+          ]
+        },
+        {
+          "id": "u9_s3",
+          "en": "I have already finished the report for today's meeting.",
+          "zh": "我已经把今天会议的报告写完了。",
+          "segments": [
+            {
+              "text": "I "
+            },
+            {
+              "text": "have already finished",
+              "grammarId": "g_perf_form"
+            },
+            {
+              "text": "\nthe report for today's meeting."
+            }
+          ]
+        }
+      ],
+      "grammarPoints": [
+        {
+          "id": "g_perf_form",
+          "title": "have / has + 过去分词",
+          "tag": "核心结构",
+          "explanation": "表示过去发生的动作对现在造成影响，或从过去一直持续到现在。he/she/it 用 has，其余用 have。",
+          "exampleEn": "He has already sent the email.",
+          "exampleZh": "他已经把邮件发过去了。"
+        },
+        {
+          "id": "g_ever_never",
+          "title": "ever（曾经）/ never（从未）",
+          "tag": "人生经历",
+          "explanation": "Have you ever + 过去分词? 询问“你曾经……过吗”；回答常用 Yes, I have. 或 No, I've never...",
+          "exampleEn": "Have you ever tried skiing?",
+          "exampleZh": "你试过滑雪吗？"
+        },
+        {
+          "id": "g_since_for",
+          "title": "since + 时间点 / for + 时间段",
+          "tag": "高频易错",
+          "explanation": "since 后接具体起点（since 2021 / since Monday）；for 后接持续多久（for three years / for two hours）。",
+          "exampleEn": "We have known each other for five years.",
+          "exampleZh": "我们认识五年了。"
+        },
+        {
+          "id": "g_been_gone",
+          "title": "have been to vs have gone to",
+          "tag": "易混对比",
+          "explanation": "have been to 表示“去过（现在已经回来了）”；have gone to 表示“去了（人还没回来）”。",
+          "exampleEn": "She has been to Paris twice.",
+          "exampleZh": "她去过巴黎两次。"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "u9_p1",
+          "en": "Not yet.",
+          "zh": "还没有。",
+          "note": "否定完成状态"
+        },
+        {
+          "id": "u9_p2",
+          "en": "So far, so good.",
+          "zh": "到目前为止一切顺利。",
+          "note": "进度总结"
+        },
+        {
+          "id": "u9_p3",
+          "en": "Long time no see!",
+          "zh": "好久不见！",
+          "note": "重逢问候"
+        },
+        {
+          "id": "u9_p4",
+          "en": "Just finished it.",
+          "zh": "刚做完。",
+          "note": "刚刚完成"
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "u9_q1",
+          "type": "choice",
+          "grammarId": "g_perf_form",
+          "prompt": "现在完成时的基本结构是：",
+          "options": [
+            "have/has + 过去分词",
+            "am/is/are + 动词原形",
+            "did + 过去式",
+            "will + 过去分词"
+          ],
+          "answer": "have/has + 过去分词",
+          "explanation": "现在完成时由助动词 have/has 加过去分词构成。"
+        },
+        {
+          "id": "u9_q2",
+          "type": "fill",
+          "grammarId": "g_since_for",
+          "prompt": "填入 since 或 for：I have studied English ___ three years.",
+          "answer": "for",
+          "explanation": "three years 是一段时间，用 for。",
+          "zh": "我已经学英语三年了。"
+        },
+        {
+          "id": "u9_q3",
+          "type": "fill",
+          "grammarId": "g_since_for",
+          "prompt": "填入 since 或 for：He has worked here ___ 2020.",
+          "answer": "since",
+          "explanation": "2020 是具体起点时间，用 since。",
+          "zh": "他从 2020 年起就在这里工作。"
+        },
+        {
+          "id": "u9_q4",
+          "type": "choice",
+          "grammarId": "g_ever_never",
+          "prompt": "想问“你曾经去过伦敦吗？”，正确句子是：",
+          "options": [
+            "Have you ever been to London?",
+            "Did you ever been to London?",
+            "Are you ever gone to London?",
+            "Have you ever go to London?"
+          ],
+          "answer": "Have you ever been to London?",
+          "explanation": "询问经历用 Have you ever been to...?。"
+        },
+        {
+          "id": "u9_q5",
+          "type": "fill",
+          "grammarId": "g_perf_form",
+          "prompt": "填入第三人称完成时助动词：She ___ already left.",
+          "answer": "has",
+          "explanation": "she 搭配助动词 has。",
+          "zh": "她已经离开了。"
+        },
+        {
+          "id": "u9_q6",
+          "type": "choice",
+          "grammarId": "g_been_gone",
+          "prompt": "“她去超市了（还没回来）”应表达为：",
+          "options": [
+            "She has gone to the store.",
+            "She has been to the store.",
+            "She goes to store yet.",
+            "She did gone to the store."
+          ],
+          "answer": "She has gone to the store.",
+          "explanation": "have gone to 表示去了尚未返回。"
+        },
+        {
+          "id": "u9_q7",
+          "type": "choice",
+          "grammarId": "g_perf_form",
+          "prompt": "write 的过去分词是：",
+          "options": [
+            "written",
+            "wrote",
+            "writed",
+            "writing"
+          ],
+          "answer": "written",
+          "explanation": "write → wrote → written。"
+        },
+        {
+          "id": "u9_q8",
+          "type": "fill",
+          "grammarId": "g_ever_never",
+          "prompt": "填入表示“从未”的副词：I have ___ tried sushi.",
+          "answer": "never",
+          "explanation": "have never + 过去分词 表示“从未做过”。",
+          "zh": "我从没吃过寿司。"
+        },
+        {
+          "id": "u9_q9",
+          "type": "choice",
+          "grammarId": "g_perf_form",
+          "prompt": "一般疑问句 “Have you finished ___?”（还没有吗），句尾常用：",
+          "options": [
+            "yet",
+            "already",
+            "since",
+            "ago"
+          ],
+          "answer": "yet",
+          "explanation": "yet 常用于现在完成时的疑问句和否定句句尾。"
+        },
+        {
+          "id": "u9_q10",
+          "type": "fill",
+          "grammarId": "g_perf_form",
+          "prompt": "填入 see 的过去分词：I haven't ___ him today.",
+          "answer": "seen",
+          "explanation": "see → saw → seen。",
+          "zh": "我今天还没见过他。"
+        },
+        {
+          "id": "u9_q11",
+          "type": "choice",
+          "grammarId": "g_perf_form",
+          "prompt": "对方问 “Have you eaten lunch yet?”，回答“还没”是：",
+          "options": [
+            "Not yet.",
+            "Not already.",
+            "Never ago.",
+            "No, I didn't yet."
+          ],
+          "answer": "Not yet.",
+          "explanation": "Not yet 是最地道简洁的回答。"
+        },
+        {
+          "id": "u9_q12",
+          "type": "fill",
+          "grammarId": "g_since_for",
+          "prompt": "补全“自从周一以来”：They haven't called ___ Monday.",
+          "answer": "since",
+          "explanation": "Monday 是起点时间，用 since。",
+          "zh": "他们从周一到现在一直没打电话。"
+        },
+        {
+          "id": "u9_q13",
+          "type": "choice",
+          "grammarId": "g_perf_form",
+          "prompt": "哪句正确区分了过去时与现在完成时？",
+          "options": [
+            "I watched that film yesterday.",
+            "I have watched that film yesterday.",
+            "I have seen him two days ago.",
+            "I did already finish it."
+          ],
+          "answer": "I watched that film yesterday.",
+          "explanation": "带 yesterday / ago 等具体过去时间点必须用一般过去时。"
+        },
+        {
+          "id": "u9_q14",
+          "type": "fill",
+          "grammarId": "g_been_gone",
+          "prompt": "补全“去过两次”：I have ___ to Beijing twice.",
+          "answer": "been",
+          "explanation": "have been to 表示“去过且已回来”。",
+          "zh": "我去过北京两次。"
+        },
+        {
+          "id": "u9_q15",
+          "type": "choice",
+          "grammarId": "g_perf_form",
+          "prompt": "eat 的过去分词是：",
+          "options": [
+            "eaten",
+            "ate",
+            "eated",
+            "eating"
+          ],
+          "answer": "eaten",
+          "explanation": "eat → ate → eaten。"
+        },
+        {
+          "id": "u9_q16",
+          "type": "fill",
+          "grammarId": "g_perf_form",
+          "prompt": "补全“刚刚”副词：We have ___ arrived at the hotel.",
+          "answer": "just",
+          "explanation": "have just + 过去分词 表示“刚刚完成某事”。",
+          "zh": "我们刚刚到达酒店。"
+        },
+        {
+          "id": "u9_q17",
+          "type": "choice",
+          "grammarId": "g_ever_never",
+          "prompt": "在口语中 “So far, so good.” 的意思是：",
+          "options": [
+            "到目前为止一切顺利",
+            "太远了所以很好",
+            "非常久没见面了",
+            "马上就要结束了"
+          ],
+          "answer": "到目前为止一切顺利",
+          "explanation": "so far 表示“到目前为止”。"
+        }
+      ]
+    },
+    {
+      "id": "u10",
+      "badgeTop": "U",
+      "badgeBottom": "10",
+      "accentHex": "#9333EA",
+      "title": "单元10 情态动词与贴心建议",
+      "summary": "表达：掌握 should / must / have to / might 的语气轻重",
+      "sentences": [
+        {
+          "id": "u10_s1",
+          "en": "You look tired. You should get some rest tonight.",
+          "zh": "你看起来累了，今晚应该好好休息一下。",
+          "segments": [
+            {
+              "text": "You look tired.\nYou "
+            },
+            {
+              "text": "should get",
+              "grammarId": "g_should"
+            },
+            {
+              "text": " some rest tonight."
+            }
+          ]
+        },
+        {
+          "id": "u10_s2",
+          "en": "We have to leave now, or we might miss the train.",
+          "zh": "我们现在必须走了，不然可能会赶不上火车。",
+          "segments": [
+            {
+              "text": "We "
+            },
+            {
+              "text": "have to",
+              "grammarId": "g_must_have_to"
+            },
+            {
+              "text": " leave now,\nor we "
+            },
+            {
+              "text": "might",
+              "grammarId": "g_might"
+            },
+            {
+              "text": " miss the train."
+            }
+          ]
+        },
+        {
+          "id": "u10_s3",
+          "en": "You don't have to hurry; we still have plenty of time.",
+          "zh": "你不用着急，我们时间还很充裕。",
+          "segments": [
+            {
+              "text": "You "
+            },
+            {
+              "text": "don't have to",
+              "grammarId": "g_must_not"
+            },
+            {
+              "text": " hurry;\nwe still have plenty of time."
+            }
+          ]
+        }
+      ],
+      "grammarPoints": [
+        {
+          "id": "g_should",
+          "title": "should / shouldn't + 动词原形",
+          "tag": "温和建议",
+          "explanation": "给朋友提建议或表达“应该做某事”。所有情态动词（should / must / might / can）后都接动词原形，且没有人称变化。",
+          "exampleEn": "You should drink more warm water.",
+          "exampleZh": "你应该多喝点温水。"
+        },
+        {
+          "id": "g_must_have_to",
+          "title": "must 与 have to（必须）",
+          "tag": "强制义务",
+          "explanation": "must 多指说话人主观强调“必须”；have to 多指规则或客观情况“不得不”。",
+          "exampleEn": "I have to wear a helmet when cycling.",
+          "exampleZh": "骑车时我必须戴头盔。"
+        },
+        {
+          "id": "g_must_not",
+          "title": "mustn't（禁止）vs don't have to（不必）",
+          "tag": "高频陷阱",
+          "explanation": "mustn't 表示“绝对禁止不能做”；don't have to 表示“没必要做，但想做也行”，语气完全不同！",
+          "exampleEn": "You don't have to bring anything.",
+          "exampleZh": "你不需要带任何东西。"
+        },
+        {
+          "id": "g_might",
+          "title": "might / may（可能）",
+          "tag": "推测语气",
+          "explanation": "表示不太确定的可能性（大概 30%~50%）：Take an umbrella; it might rain.",
+          "exampleEn": "I might arrive ten minutes late.",
+          "exampleZh": "我可能会晚到十分钟。"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "u10_p1",
+          "en": "Why don't you ...?",
+          "zh": "你何不……呢？",
+          "note": "轻松提建议"
+        },
+        {
+          "id": "u10_p2",
+          "en": "Take it easy.",
+          "zh": "别太紧张/放轻松。",
+          "note": "安慰对方"
+        },
+        {
+          "id": "u10_p3",
+          "en": "No need to rush.",
+          "zh": "不用着急。",
+          "note": "宽慰表达"
+        },
+        {
+          "id": "u10_p4",
+          "en": "Good call!",
+          "zh": "明智的决定！",
+          "note": "赞赏建议"
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "u10_q1",
+          "type": "fill",
+          "grammarId": "g_should",
+          "prompt": "补全建议情态动词：You ___ see a doctor soon.",
+          "answer": "should",
+          "explanation": "提出温和建议用 should + 动词原形。",
+          "zh": "你应该尽快去看医生。"
+        },
+        {
+          "id": "u10_q2",
+          "type": "choice",
+          "grammarId": "g_must_not",
+          "prompt": "表达“你不需要早起（没必要）”，应该用：",
+          "options": [
+            "don't have to",
+            "mustn't",
+            "can't",
+            "shouldn't"
+          ],
+          "answer": "don't have to",
+          "explanation": "don't have to 表示“不必”，mustn't 表示“禁止”。"
+        },
+        {
+          "id": "u10_q3",
+          "type": "fill",
+          "grammarId": "g_might",
+          "prompt": "填入表示“可能”的情态动词：Bring a coat; it ___ get cold.",
+          "answer": "might",
+          "explanation": "might 表示不确定的可能性。",
+          "zh": "带件外套吧，天气可能会变冷。"
+        },
+        {
+          "id": "u10_q4",
+          "type": "choice",
+          "grammarId": "g_should",
+          "prompt": "下列哪一句语法正确？",
+          "options": [
+            "She should rest more.",
+            "She shoulds rest more.",
+            "She should to rest more.",
+            "She should resting more."
+          ],
+          "answer": "She should rest more.",
+          "explanation": "情态动词无三单变化，后直接接动词原形。"
+        },
+        {
+          "id": "u10_q5",
+          "type": "choice",
+          "grammarId": "g_must_not",
+          "prompt": "“这里严禁停车”应该翻译为：",
+          "options": [
+            "You mustn't park here.",
+            "You don't have to park here.",
+            "You might park here.",
+            "You needn't park here."
+          ],
+          "answer": "You mustn't park here.",
+          "explanation": "mustn't 表达明确“禁止”。"
+        },
+        {
+          "id": "u10_q6",
+          "type": "fill",
+          "grammarId": "g_must_have_to",
+          "prompt": "补全“不得不”短语：We ___ to finish this by Friday.",
+          "answer": "have",
+          "explanation": "have to 表示客观必须做某事。",
+          "zh": "我们必须在周五前完成这件事。"
+        },
+        {
+          "id": "u10_q7",
+          "type": "choice",
+          "grammarId": "g_should",
+          "prompt": "用 Why don't you...? 提建议时，后面接：",
+          "options": [
+            "动词原形",
+            "动词 -ing",
+            "to + 动词原形",
+            "过去式"
+          ],
+          "answer": "动词原形",
+          "explanation": "Why don't you take a break? 后接动词原形。"
+        },
+        {
+          "id": "u10_q8",
+          "type": "fill",
+          "grammarId": "g_must_have_to",
+          "prompt": "填入第三人称形式：He ___ to take medicine twice a day.",
+          "answer": "has",
+          "explanation": "单数第三人称 he 使用 has to。",
+          "zh": "他每天必须吃两次药。"
+        },
+        {
+          "id": "u10_q9",
+          "type": "choice",
+          "grammarId": "g_might",
+          "prompt": "“他可能已经在家了”语气最委婉不确定的是：",
+          "options": [
+            "He might be at home.",
+            "He must be at home.",
+            "He has to be at home.",
+            "He will be at home."
+          ],
+          "answer": "He might be at home.",
+          "explanation": "might 表示把握不大的一种推测。"
+        },
+        {
+          "id": "u10_q10",
+          "type": "fill",
+          "grammarId": "g_should",
+          "prompt": "补全否定建议：You ___ stay up too late.",
+          "answer": "shouldn't",
+          "explanation": "shouldn't 表示“不应该”。",
+          "zh": "你不应该熬夜太晚。"
+        },
+        {
+          "id": "u10_q11",
+          "type": "choice",
+          "grammarId": "g_must_have_to",
+          "prompt": "看到灯还亮着，很有把握推测“他一定在办公室”：",
+          "options": [
+            "He must be in the office.",
+            "He shouldn't be in the office.",
+            "He don't have to be there.",
+            "He can't be there."
+          ],
+          "answer": "He must be in the office.",
+          "explanation": "must be 用于非常肯定的逻辑推测。"
+        },
+        {
+          "id": "u10_q12",
+          "type": "fill",
+          "grammarId": "g_must_not",
+          "prompt": "补全“没必要着急”：No ___ to rush.",
+          "answer": "need",
+          "explanation": "No need to... 表示“没必要……”。",
+          "zh": "没必要着急。"
+        },
+        {
+          "id": "u10_q13",
+          "type": "choice",
+          "grammarId": "g_should",
+          "prompt": "朋友特别焦虑，最贴心的安慰是：",
+          "options": [
+            "Take it easy.",
+            "Hurry up now.",
+            "Stop talking.",
+            "It's your fault."
+          ],
+          "answer": "Take it easy.",
+          "explanation": "Take it easy 表示“放轻松/别紧张”。"
+        },
+        {
+          "id": "u10_q14",
+          "type": "choice",
+          "grammarId": "g_might",
+          "prompt": "向老师礼貌请假“我能早走吗？”，最合适的是：",
+          "options": [
+            "May I leave early today?",
+            "Must I leave early today?",
+            "Should I leaves early?",
+            "Will I left early?"
+          ],
+          "answer": "May I leave early today?",
+          "explanation": "May I...? 比 Can I...? 更加正式礼貌。"
+        },
+        {
+          "id": "u10_q15",
+          "type": "fill",
+          "grammarId": "g_should",
+          "prompt": "补全反问提议词：___ don't you ask Anna for help?",
+          "answer": "Why",
+          "explanation": "Why don't you...? 表示“你为什么不……呢？”。",
+          "zh": "你为什么不找安娜帮忙呢？"
+        },
+        {
+          "id": "u10_q16",
+          "type": "choice",
+          "grammarId": "g_must_have_to",
+          "prompt": "“你昨天不得不加班吗？”正确问法是：",
+          "options": [
+            "Did you have to work late?",
+            "Must you worked late?",
+            "Have you must work late?",
+            "Do you had to work late?"
+          ],
+          "answer": "Did you have to work late?",
+          "explanation": "have to 的过去时疑问句借助 Did + have to。"
+        },
+        {
+          "id": "u10_q17",
+          "type": "choice",
+          "grammarId": "g_should",
+          "prompt": "朋友夸你 “Good call!” 意思是：",
+          "options": [
+            "这个决定很明智",
+            "打电话信号真好",
+            "快给我回电话",
+            "你声音很大"
+          ],
+          "answer": "这个决定很明智",
+          "explanation": "Good call 在口语里指“好主意/明智判断”。"
+        }
+      ]
+    },
+    {
+      "id": "u11",
+      "badgeTop": "U",
+      "badgeBottom": "11",
+      "accentHex": "#2563EB",
+      "title": "单元11 职场沟通、电话与邮件",
+      "summary": "场景：开会确认、礼貌请人重说、约时间与邮件跟进表达",
+      "sentences": [
+        {
+          "id": "u11_s1",
+          "en": "Could you repeat that a little more slowly, please?",
+          "zh": "请问您能稍微慢一点再重复一遍吗？",
+          "segments": [
+            {
+              "text": "Could you repeat that",
+              "grammarId": "g_clarify"
+            },
+            {
+              "text": "\na little more slowly,\nplease?"
+            }
+          ]
+        },
+        {
+          "id": "u11_s2",
+          "en": "I'm writing to follow up on our meeting last Tuesday.",
+          "zh": "我写这封邮件是为了跟进我们上周二的会议。",
+          "segments": [
+            {
+              "text": "I'm writing to "
+            },
+            {
+              "text": "follow up on",
+              "grammarId": "g_follow_up"
+            },
+            {
+              "text": "\nour meeting last Tuesday."
+            }
+          ]
+        },
+        {
+          "id": "u11_s3",
+          "en": "Let's schedule a quick call to keep everyone on the same page.",
+          "zh": "我们约个简短电话，让大家都对齐进度吧。",
+          "segments": [
+            {
+              "text": "Let's "
+            },
+            {
+              "text": "schedule a quick call",
+              "grammarId": "g_schedule"
+            },
+            {
+              "text": "\nto keep everyone "
+            },
+            {
+              "text": "on the same page",
+              "grammarId": "g_same_page"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "grammarPoints": [
+        {
+          "id": "g_clarify",
+          "title": "听不清时礼貌请求重说",
+          "tag": "会议救场",
+          "explanation": "比 Say again! 礼貌得多：Could you repeat that? / Sorry, I didn't catch that. / Could you speak up a bit?",
+          "exampleEn": "Sorry, I didn't quite catch the last part.",
+          "exampleZh": "抱歉，最后那部分我没太听清。"
+        },
+        {
+          "id": "g_follow_up",
+          "title": "follow up on（跟进某事）",
+          "tag": "邮件高频",
+          "explanation": "职场邮件跟进项目或回复常用 follow up on + 名词（on the proposal / on our call）。",
+          "exampleEn": "Just following up on my previous email.",
+          "exampleZh": "跟进一下我上一封邮件。"
+        },
+        {
+          "id": "g_schedule",
+          "title": "schedule / reschedule a call",
+          "tag": "日程安排",
+          "explanation": "schedule 表示安排日程；reschedule 表示改期；postpone 表示推迟。",
+          "exampleEn": "Can we reschedule to Thursday morning?",
+          "exampleZh": "我们可以改期到周四早上吗？"
+        },
+        {
+          "id": "g_same_page",
+          "title": "on the same page（达成共识）",
+          "tag": "地道职场",
+          "explanation": "字面意思是“翻到同一页”，引申为“信息对齐、思路一致”。",
+          "exampleEn": "Are we all on the same page?",
+          "exampleZh": "大家对这件事都达成一致了吗？"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "u11_p1",
+          "en": "Keep me posted.",
+          "zh": "有进展随时告诉我。",
+          "note": "邮件结尾常用"
+        },
+        {
+          "id": "u11_p2",
+          "en": "Please find attached...",
+          "zh": "附件中是……",
+          "note": "发送附件"
+        },
+        {
+          "id": "u11_p3",
+          "en": "Does 3 PM work for you?",
+          "zh": "下午三点你方便吗？",
+          "note": "约时间"
+        },
+        {
+          "id": "u11_p4",
+          "en": "I'll get back to you soon.",
+          "zh": "我很快回复你。",
+          "note": "确认收到"
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "u11_q1",
+          "type": "choice",
+          "grammarId": "g_clarify",
+          "prompt": "开会没听清对方说话，最礼貌的表达是：",
+          "options": [
+            "Sorry, I didn't catch that.",
+            "What? Speak loud!",
+            "Say again now.",
+            "I don't hear you."
+          ],
+          "answer": "Sorry, I didn't catch that.",
+          "explanation": "I didn't catch that 是地道礼貌的“没听清”。"
+        },
+        {
+          "id": "u11_q2",
+          "type": "fill",
+          "grammarId": "g_follow_up",
+          "prompt": "补全“跟进项目”介词：I'm following up ___ the design draft.",
+          "answer": "on",
+          "explanation": "follow up on + 事项 表示“跟进某事”。",
+          "zh": "我来跟进一下设计初稿。"
+        },
+        {
+          "id": "u11_q3",
+          "type": "choice",
+          "grammarId": "g_same_page",
+          "prompt": "同事说 “Let's get on the same page.”，意思是：",
+          "options": [
+            "我们把信息对齐一下",
+            "我们一起看同一本书",
+            "请把文件翻到下一页",
+            "大家一起去打印"
+          ],
+          "answer": "我们把信息对齐一下",
+          "explanation": "on the same page 引申为“共识一致”。"
+        },
+        {
+          "id": "u11_q4",
+          "type": "fill",
+          "grammarId": "g_schedule",
+          "prompt": "补全约时间常用动词：Does 2 PM ___ for you?",
+          "answer": "work",
+          "explanation": "Does + 时间 + work for you? 表示“这个时间你方便吗？”。",
+          "zh": "下午两点你方便吗？"
+        },
+        {
+          "id": "u11_q5",
+          "type": "choice",
+          "grammarId": "g_schedule",
+          "prompt": "想把明天的会议“改期”到周五，应该用：",
+          "options": [
+            "reschedule",
+            "repeat",
+            "review",
+            "return"
+          ],
+          "answer": "reschedule",
+          "explanation": "re- 表示重新，reschedule 表示重新排期/改期。"
+        },
+        {
+          "id": "u11_q6",
+          "type": "fill",
+          "grammarId": "g_clarify",
+          "prompt": "补全礼貌请求动词：Could you ___ that, please?",
+          "answer": "repeat",
+          "explanation": "Could you repeat that? 表示“能再说一遍吗？”。",
+          "zh": "您能再重复一遍吗？"
+        },
+        {
+          "id": "u11_q7",
+          "type": "choice",
+          "grammarId": "g_follow_up",
+          "prompt": "邮件末尾想表达“有进展随时通知我”，用：",
+          "options": [
+            "Keep me posted.",
+            "Keep me paper.",
+            "Tell me news.",
+            "Send me fast."
+          ],
+          "answer": "Keep me posted.",
+          "explanation": "Keep me posted 是地道职场常用语。"
+        },
+        {
+          "id": "u11_q8",
+          "type": "fill",
+          "grammarId": "g_same_page",
+          "prompt": "补全职场成语关键词：We are all on the same ___.",
+          "answer": "page",
+          "explanation": "on the same page 表示达成共识。",
+          "zh": "大家都达成一致/信息对齐了。"
+        },
+        {
+          "id": "u11_q9",
+          "type": "choice",
+          "grammarId": "g_follow_up",
+          "prompt": "邮件中说“我很快回复你”，最自然的是：",
+          "options": [
+            "I'll get back to you soon.",
+            "I'll come back your email.",
+            "I'll reply you back.",
+            "I'll back to you."
+          ],
+          "answer": "I'll get back to you soon.",
+          "explanation": "get back to someone 表示“稍后回复某人”。"
+        },
+        {
+          "id": "u11_q10",
+          "type": "fill",
+          "grammarId": "g_follow_up",
+          "prompt": "补全附件提示词：I have ___ the PDF file to this email.",
+          "answer": "attached",
+          "explanation": "attach 表示“添加附件”，完成时用 attached。",
+          "zh": "我已经把 PDF 文件作为附件发送了。"
+        },
+        {
+          "id": "u11_q11",
+          "type": "choice",
+          "grammarId": "g_clarify",
+          "prompt": "电话信号断断续续听不清对方声音，可以说：",
+          "options": [
+            "You're breaking up.",
+            "You are broken.",
+            "Your voice fell down.",
+            "You cut off me."
+          ],
+          "answer": "You're breaking up.",
+          "explanation": "You're breaking up 是英语通话里“你那边声音断断续续”。"
+        },
+        {
+          "id": "u11_q12",
+          "type": "fill",
+          "grammarId": "g_schedule",
+          "prompt": "补全约电话动词：Let's ___ a quick call tomorrow.",
+          "answer": "schedule",
+          "explanation": "schedule a call 表示“安排一次电话”。",
+          "zh": "我们明天安排一个简短电话吧。"
+        },
+        {
+          "id": "u11_q13",
+          "type": "choice",
+          "grammarId": "g_follow_up",
+          "prompt": "写邮件催促对方但想保持礼貌，最好用：",
+          "options": [
+            "Just a gentle reminder...",
+            "Hurry up and reply!",
+            "Why didn't you answer?",
+            "Reply right now."
+          ],
+          "answer": "Just a gentle reminder...",
+          "explanation": "Just a gentle reminder 专业又体贴。"
+        },
+        {
+          "id": "u11_q14",
+          "type": "fill",
+          "grammarId": "g_clarify",
+          "prompt": "补全“没听清”的动词：Sorry, I didn't ___ your name.",
+          "answer": "catch",
+          "explanation": "didn't catch + 信息 表示“没听清楚”。",
+          "zh": "抱歉，我没听清您的名字。"
+        },
+        {
+          "id": "u11_q15",
+          "type": "choice",
+          "grammarId": "g_schedule",
+          "prompt": "“期待您的回复”在商务邮件里常写：",
+          "options": [
+            "Looking forward to hearing from you.",
+            "Look forward to hear you.",
+            "Waiting your reply soon.",
+            "Hope you hearing me."
+          ],
+          "answer": "Looking forward to hearing from you.",
+          "explanation": "look forward to 后接动名词 hearing。"
+        },
+        {
+          "id": "u11_q16",
+          "type": "choice",
+          "grammarId": "g_same_page",
+          "prompt": "会议中请大家发言轮到下一个人，可以说：",
+          "options": [
+            "Over to you, Mark.",
+            "You do now, Mark.",
+            "Go ahead mouth, Mark.",
+            "Take word, Mark."
+          ],
+          "answer": "Over to you, Mark.",
+          "explanation": "Over to you 是交接发言权的自然表达。"
+        },
+        {
+          "id": "u11_q17",
+          "type": "fill",
+          "grammarId": "g_follow_up",
+          "prompt": "补全邮件收尾礼貌词：Best ___, Mike.",
+          "answer": "regards",
+          "explanation": "Best regards 是最常用的专业邮件落款之一。",
+          "zh": "此致敬礼，迈克。"
+        }
+      ]
+    },
+    {
+      "id": "u12",
+      "badgeTop": "U",
+      "badgeBottom": "12",
+      "accentHex": "#6D28D9",
+      "title": "单元12 连读、弱读与自然口语",
+      "summary": "冲刺：辅元连读、t 闪音、缩写弱读与母语者节奏感",
+      "sentences": [
+        {
+          "id": "u12_s1",
+          "en": "Pick it up and check it out before we leave.",
+          "zh": "我们走之前把它捡起来看看吧。",
+          "segments": [
+            {
+              "text": "Pick it up",
+              "grammarId": "g_linking"
+            },
+            {
+              "text": " and\n"
+            },
+            {
+              "text": "check it out",
+              "grammarId": "g_linking"
+            },
+            {
+              "text": " before we leave."
+            }
+          ]
+        },
+        {
+          "id": "u12_s2",
+          "en": "What are you going to do tonight?",
+          "zh": "你今晚打算做什么？（弱读连读练习）",
+          "segments": [
+            {
+              "text": "What are you",
+              "grammarId": "g_rhythm"
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "going to",
+              "grammarId": "g_reduction"
+            },
+            {
+              "text": " do tonight?"
+            }
+          ]
+        },
+        {
+          "id": "u12_s3",
+          "en": "A bottle of water, please. That sounds better!",
+          "zh": "请给我一瓶水。那样听起来好多了！",
+          "segments": [
+            {
+              "text": "A "
+            },
+            {
+              "text": "bottle of water",
+              "grammarId": "g_flap_t"
+            },
+            {
+              "text": ", please.\nThat sounds "
+            },
+            {
+              "text": "better",
+              "grammarId": "g_flap_t"
+            },
+            {
+              "text": "!"
+            }
+          ]
+        }
+      ],
+      "grammarPoints": [
+        {
+          "id": "g_linking",
+          "title": "辅音 + 元音连读",
+          "tag": "连读技巧",
+          "explanation": "前词辅音结尾、后词元音开头时自然连成一个音节流，例如 Pick it up → /pɪkɪtʌp/，Check it out → /tʃekɪtaʊt/。",
+          "exampleEn": "Hold on a second!",
+          "exampleZh": "等一下！（连读成 /hoʊldɑːnə/）"
+        },
+        {
+          "id": "g_rhythm",
+          "title": "实词重读与虚词弱读",
+          "tag": "语音节奏",
+          "explanation": "英语靠重音保持节奏：名词、实义动词、形容词清晰重读；冠词、介词、代词（a, to, of, you）轻读带过。",
+          "exampleEn": "We had a lot of fun.",
+          "exampleZh": "重读 had / lot / fun，弱读 a / of"
+        },
+        {
+          "id": "g_reduction",
+          "title": "常见口语缩读：gonna / wanna",
+          "tag": "听力解码",
+          "explanation": "自然快语速中 going to 常弱读听作 gonna，want to 听作 wanna，got to 听作 gotta。正式书写仍写完整拼写！",
+          "exampleEn": "I'm going to call him later.",
+          "exampleZh": "听感接近 I'm gonna call him later"
+        },
+        {
+          "id": "g_flap_t",
+          "title": "美音闪音 Flap T",
+          "tag": "美音特色",
+          "explanation": "t 夹在两个元音中间且后一音节非重读时（如 water / better / city），美音常轻弹成类似轻 d 的闪音。",
+          "exampleEn": "Wait a minute!",
+          "exampleZh": "等一下！（t 轻弹连读）"
+        }
+      ],
+      "phrases": [
+        {
+          "id": "u12_p1",
+          "en": "Check it out!",
+          "zh": "快来看看！",
+          "note": "辅元连读经典"
+        },
+        {
+          "id": "u12_p2",
+          "en": "Hold on a second.",
+          "zh": "稍等一下。",
+          "note": "连续连读"
+        },
+        {
+          "id": "u12_p3",
+          "en": "Let me know.",
+          "zh": "告诉我一声。",
+          "note": "口语常弱读为 lemme know"
+        },
+        {
+          "id": "u12_p4",
+          "en": "Not at all.",
+          "zh": "一点也不 / 不客气。",
+          "note": "t 夹元音连读"
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "u12_q1",
+          "type": "choice",
+          "grammarId": "g_linking",
+          "prompt": "下列哪一组短语最容易发生「辅音 + 元音」连读？",
+          "options": [
+            "Pick it up",
+            "Big cat",
+            "Go home",
+            "My book"
+          ],
+          "answer": "Pick it up",
+          "explanation": "pick(k)+it(ɪ)+up(ʌ) 都是辅音结尾接元音开头。"
+        },
+        {
+          "id": "u12_q2",
+          "type": "choice",
+          "grammarId": "g_rhythm",
+          "prompt": "自然语流中，通常需要「重读」的是哪类词？",
+          "options": [
+            "名词和实义动词",
+            "介词和冠词",
+            "人称代词",
+            "所有单词同样响"
+          ],
+          "answer": "名词和实义动词",
+          "explanation": "承载核心信息的实词重读，功能虚词弱读。"
+        },
+        {
+          "id": "u12_q3",
+          "type": "fill",
+          "grammarId": "g_reduction",
+          "prompt": "听力中听到 “gonna”，对应的标准完整拼写是：going ___",
+          "answer": "to",
+          "explanation": "gonna 是 going to 的自然口语弱读。",
+          "zh": "“打算……”（going to 的口语弱读）。"
+        },
+        {
+          "id": "u12_q4",
+          "type": "choice",
+          "grammarId": "g_flap_t",
+          "prompt": "美音里 water 和 better 中的 t 夹在元音间通常会发成：",
+          "options": [
+            "轻快的闪音（近似轻 d）",
+            "特别重的爆破音 t",
+            "直接变成音 k",
+            "拉长两秒的 s"
+          ],
+          "answer": "轻快的闪音（近似轻 d）",
+          "explanation": "这就是美音标志性的 Flap T 现象。"
+        },
+        {
+          "id": "u12_q5",
+          "type": "fill",
+          "grammarId": "g_reduction",
+          "prompt": "听到 “wanna”，对应的完整形式是：want ___",
+          "answer": "to",
+          "explanation": "wanna = want to（非正式口语缩读）。",
+          "zh": "“想要……”（want to 的口语弱读）。"
+        },
+        {
+          "id": "u12_q6",
+          "type": "choice",
+          "grammarId": "g_linking",
+          "prompt": "Check it out! 连读时听感最接近：",
+          "options": [
+            "che-ki-tout",
+            "check / it / out",
+            "che-out-it",
+            "ch-kit-o"
+          ],
+          "answer": "che-ki-tout",
+          "explanation": "k 与 i 连读，t 与 ou 连读。"
+        },
+        {
+          "id": "u12_q7",
+          "type": "fill",
+          "grammarId": "g_linking",
+          "prompt": "补全“等一下”连读短语：Hold ___ a second.",
+          "answer": "on",
+          "explanation": "Hold on a second 中 d+o 和 n+a 均自然连读。",
+          "zh": "稍等一下。"
+        },
+        {
+          "id": "u12_q8",
+          "type": "choice",
+          "grammarId": "g_rhythm",
+          "prompt": "在句子 “I want to buy a cup of coffee.” 中，通常弱读的是：",
+          "options": [
+            "to / a / of",
+            "want / buy / coffee",
+            "buy / cup / coffee",
+            "want / coffee"
+          ],
+          "answer": "to / a / of",
+          "explanation": "介词和冠词属于虚词，在句中弱读带过。"
+        },
+        {
+          "id": "u12_q9",
+          "type": "fill",
+          "grammarId": "g_linking",
+          "prompt": "补全“一点也不”连读短语：Not ___ all.",
+          "answer": "at",
+          "explanation": "Not at all 三个词之间发生连续辅元连读。",
+          "zh": "一点也不 / 不客气。"
+        },
+        {
+          "id": "u12_q10",
+          "type": "choice",
+          "grammarId": "g_reduction",
+          "prompt": "关于 gonna / wanna 的使用，下面哪种说法正确？",
+          "options": [
+            "多用于日常口语，正式邮件要写完整形式",
+            "正式合同里必须写 gonna",
+            "只能在英国使用",
+            "表示过去时"
+          ],
+          "answer": "多用于日常口语，正式邮件要写完整形式",
+          "explanation": "缩读主要用于听懂口语和轻松对话，正式写作写 full form。"
+        },
+        {
+          "id": "u12_q11",
+          "type": "choice",
+          "grammarId": "g_linking",
+          "prompt": "听到 “Did you eat?” 被说成类似 “Didja eat?”，发生了：",
+          "options": [
+            "同化音变（d + y → j）",
+            "拼写错误",
+            "美式倒装",
+            "被动语态"
+          ],
+          "answer": "同化音变（d + y → j）",
+          "explanation": "d 遇上后面的 y 容易自然同化成 /dʒ/。"
+        },
+        {
+          "id": "u12_q12",
+          "type": "fill",
+          "grammarId": "g_reduction",
+          "prompt": "听到 “lemme”，对应的完整表达是：let ___",
+          "answer": "me",
+          "explanation": "let me 在快语速口语中常连成 lemme。",
+          "zh": "“让我……”（let me 的口语弱读）。"
+        },
+        {
+          "id": "u12_q13",
+          "type": "choice",
+          "grammarId": "g_rhythm",
+          "prompt": "在 “Can you help me?” 里，虚词 can 的弱读发音接近：",
+          "options": [
+            "/kən/",
+            "/kæn/ 重读拉长",
+            "/kɑːnt/",
+            "/kiːn/"
+          ],
+          "answer": "/kən/",
+          "explanation": "肯定疑问句中 can 常弱读为轻短的 /kən/。"
+        },
+        {
+          "id": "u12_q14",
+          "type": "fill",
+          "grammarId": "g_flap_t",
+          "prompt": "补全经典美音闪音例句：Wait a ___!",
+          "answer": "minute",
+          "explanation": "Wait a minute 中的 t 发生闪音连读。",
+          "zh": "等一下！"
+        },
+        {
+          "id": "u12_q15",
+          "type": "choice",
+          "grammarId": "g_linking",
+          "prompt": "哪一组短语会出现“前词辅音 + 后词相同辅音”的叠音合并？",
+          "options": [
+            "next time",
+            "nice car",
+            "big apple",
+            "red orange"
+          ],
+          "answer": "next time",
+          "explanation": "next(t) + time(t) 相同爆破音合并停顿只发一次。"
+        },
+        {
+          "id": "u12_q16",
+          "type": "choice",
+          "grammarId": "g_reduction",
+          "prompt": "口语中 “I have to go” 常听成 “I hafta go”，是因为：",
+          "options": [
+            "have to 的 v 发生了清化弱读",
+            "拼写改版了",
+            "主语变复数了",
+            "表达不同意思"
+          ],
+          "answer": "have to 的 v 发生了清化弱读",
+          "explanation": "浊辅音 v 受后面清辅音 t 影响清化为 f。"
+        },
+        {
+          "id": "u12_q17",
+          "type": "fill",
+          "grammarId": "g_linking",
+          "prompt": "补全常见结尾短语：Let me ___ if you need anything.",
+          "answer": "know",
+          "explanation": "Let me know 表示“告诉我一声”。",
+          "zh": "如果你需要什么随时告诉我一声。"
+        }
+      ]
+    }
+  ]
+}

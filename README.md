@@ -1,11 +1,13 @@
-<div align="center">
+# 百练 (Bai Lian)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Android 原生英语卡片学习应用（Kotlin + Jetpack Compose），基于 **Kyant0/AndroidLiquidGlass** (`io.github.kyant0:backdrop`) 与冷色调黑白透明玻璃美学重新设计。
 
-  <h1>Built with AI Studio</h2>
+## 核心特性
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+- **圆弧扇形卡片选课台**：主页单元卡片沿圆弧排开，去掉底部「开始学习」按钮；左右拖动整列贴弧滑行并带惯性吸附，到达弧顶自动放大回正，标题与圆点同步切换。
+- **3D 透视倾斜与镜像流光**：按压弧顶卡片时跟随触摸坐标产生 3D 透视倾斜与镜面反射流光，松手后通过阻尼弹簧平滑回正。
+- **共享元素转场**：轻点弧顶卡片后通过 `SharedTransitionLayout` 连续缩放展开进入精讲与测验详情页。
+- **Apple 式 Liquid Glass 体系**：全部按钮、卡片、底部悬浮胶囊导航栏与弹窗均基于 `io.github.kyant0:backdrop` 与 `io.github.kyant0:shapes` 连续 R 角实现，纯黑白冷色调、无蓝色模板、无表情符号。
+- **流体形变与橡皮筋抽屉**：设置与模板弹窗支持从胶囊按钮位置高阻尼流体形变展开；课程库、笔记与拓展表达采用支持速度投影吸附与橡皮筋回弹的自定义底部抽屉。
+- **ZIP 自动提取课程**：导入页与设置中均支持选择 `.zip` 压缩包或单文件 `.json`，在内存中安全提取全部有效 JSON 课程写入本地 Room 数据库并保留学习进度与笔记。
+- **完整学习闭环**：精讲句子语法点按解析、英语 TTS 正常/慢速朗读、单选与句内填空测验、错题重练、无注释复习模式、收藏与笔记搜索。
